@@ -1,0 +1,154 @@
+IT Guide: Network Drives and Shared File Access
+Document ID: IT-TG-012
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide explains how to access company network drives (shared folders), how to map drives to your laptop, how to request access, and how to troubleshoot common access issues.
+
+---
+
+1. NETWORK DRIVES OVERVIEW
+
+Network drives are centralized file storage locations hosted on company file servers. They allow teams to share documents, collaborate on files, and ensure important files are backed up.
+
+Advantages of network drives:
+- Automatic daily backups (unlike local laptop storage)
+- Accessible from any company device
+- Team collaboration — multiple people can access and edit shared files
+- Version control via Windows file history
+
+Network drives require VPN or office network connection. You cannot access them from home without VPN.
+
+---
+
+2. STANDARD DEPARTMENTAL DRIVES
+
+Domain-joined laptops automatically map the following drives at login (when on the office network or VPN):
+
+H: Drive (Personal drive):
+- Each employee has their own H: drive (e.g., \\fileserver\users\firstname.lastname)
+- Only you can access this drive — it is private
+- 20 GB storage quota per person; request expansion via helpdesk.company.internal if needed
+- Backed up daily; files can be restored from backup for up to 30 days
+
+P: Drive (Department drive):
+- Shared by all members of your department (e.g., \\fileserver\departments\finance)
+- Visible to your entire department; permissions can be restricted to specific folders within the drive
+- No storage quota (department-wide allocation)
+
+G: Drive (Company-wide public drive):
+- Accessible to all employees
+- Contains company policies, templates, forms, and announcements
+- Most folders are read-only; only Communications and HR can publish to the G: drive root
+
+If these drives do not appear automatically when you log in, proceed to Section 4 (Mapping a Drive Manually).
+
+---
+
+3. REQUESTING ACCESS TO A SHARED FOLDER
+
+To access a shared folder you do not currently have access to (e.g., a project folder on a different department's P: drive):
+
+1. Go to helpdesk.company.internal > "Access Requests" > "Shared Folder Access"
+2. Enter the full folder path (e.g., \\fileserver\departments\marketing\campaigns\2024)
+3. Specify the access level needed: Read-only or Read/Write
+4. Provide a brief justification: why you need access and which project or task it supports
+5. Your manager approves the request
+6. The data owner (typically the department head of the folder's department) also approves
+7. IT grants access within 2 business days of both approvals
+
+Tip: If you don't know the exact path, ask a colleague who already has access to send you the path. You can also browse the folder structure once you've mapped your access: see Section 4.
+
+---
+
+4. MAPPING A NETWORK DRIVE MANUALLY
+
+If automatic drive mapping fails or you need to access a folder not automatically mapped:
+
+Windows:
+1. Open File Explorer
+2. Right-click "This PC" (in the left sidebar) > "Map network drive"
+3. Select an available drive letter (e.g., M:, N:, X:)
+4. Enter the folder path: \\fileserver\[share]\[folder] (e.g., \\fileserver\projects\Falcon)
+5. Check "Reconnect at sign-in" so the drive remaps every time you log in
+6. If prompted for credentials: enter COMPANY\firstname.lastname and your corporate password
+7. Click Finish
+
+Mac:
+1. Finder > Go menu > "Connect to Server" (or press Cmd+K)
+2. Enter the server path: smb://fileserver/[share]/[folder] (e.g., smb://fileserver/projects/Falcon)
+3. Click Connect
+4. Authenticate with corporate username (COMPANY\firstname.lastname) and password
+5. The share appears in Finder under Locations
+
+The full list of available network share paths is available at helpdesk.company.internal > "Network Drives."
+
+---
+
+5. TROUBLESHOOTING: ACCESS DENIED
+
+"\\fileserver\... is not accessible. Access is denied."
+
+This means one of:
+- You do not have permission to access this folder — submit an Access Request (see Section 3)
+- Your account permissions need to refresh — disconnect from VPN, reconnect, then try again
+- The folder path is incorrect (typo or folder moved) — verify the path with a colleague who can access it
+
+To check your permissions on a specific folder:
+Right-click the folder > Properties > Security tab. Your username (COMPANY\firstname.lastname) should be listed with at least Read permissions. If you are not listed, submit an Access Request.
+
+---
+
+6. TROUBLESHOOTING: CANNOT CONNECT TO FILE SERVER
+
+"\\fileserver could not be found" or "Network path not found."
+
+Common causes and fixes:
+
+VPN is not connected:
+Network drives require VPN when working remotely. Check AnyConnect is connected (padlock icon in the taskbar). Connect and try again.
+
+Firewall blocking SMB:
+Some home routers or hotel networks block SMB ports (445/TCP). Workaround: use Citrix (citrix.company.com) to access files via a virtual desktop.
+
+File server is temporarily offline:
+Check status.company.com for any reported fileserver outages. If no outage is listed, call ext. 5500.
+
+DNS resolution failure:
+Open Command Prompt: run nslookup fileserver. If it does not return an IP address, run ipconfig /flushdns, reconnect VPN, and try again.
+
+---
+
+7. TROUBLESHOOTING: SLOW FILE ACCESS
+
+If files on network drives open or save very slowly:
+
+- Check your internet speed: network drive performance depends on your connection speed, especially when on VPN. Expected minimum: 10 Mbps upload.
+- Close large files when not in use: Excel files over 50 MB can be slow over VPN; work on them locally (copy to Desktop, edit, save back to network drive when done).
+- Avoid opening files directly from network drives in resource-intensive applications (Photoshop, video editors) — copy to local Desktop first, work on them there, copy back when done.
+- Use OneDrive for active collaboration: for files that need frequent edits and collaboration, OneDrive is faster and provides real-time collaboration features that network drives do not.
+
+---
+
+8. NETWORK DRIVES VS. ONEDRIVE
+
+When to use network drives:
+- Departmental shared files where access control by folder structure is important
+- Files requiring strict on-premises storage for compliance reasons
+- Legacy workflows where teams are accustomed to mapped drives
+
+When to use OneDrive / SharePoint:
+- Your personal work files (OneDrive automatically syncs Documents, Desktop, Pictures)
+- Active team collaboration with real-time co-authoring (OneDrive/SharePoint support simultaneous editing; network drives do not)
+- Files that need to be accessed from personal devices or without VPN
+
+Tip: The company is gradually migrating shared folders from network drives to SharePoint. Expect an email from IT when your department's migration is scheduled.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for network drive support.
+Submit access requests at helpdesk.company.internal > "Access Requests" > "Shared Folder Access."

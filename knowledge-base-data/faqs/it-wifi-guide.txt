@@ -1,0 +1,131 @@
+IT Guide: Office Wi-Fi and Network Connectivity
+Document ID: IT-TG-008
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide explains the company's Wi-Fi networks, how to connect, how to troubleshoot connectivity problems, and home network guidance for remote workers.
+
+---
+
+1. OFFICE WI-FI NETWORKS
+
+The company operates three Wi-Fi SSIDs in all office locations:
+
+Corp-Secure (primary — use this):
+- For company-managed laptops and devices joined to the company domain
+- Certificate-based authentication — your device connects automatically when you log in with your corporate credentials
+- Full access to all internal company systems and internet
+- You do not need to enter a password; authentication is handled automatically via your device certificate
+
+Corp-Guest (for visitors and personal devices):
+- For visitors, contractors, personal phones, and tablets
+- Requires a daily guest password (displayed at reception and in conference rooms)
+- Internet access only — no access to internal company systems, file shares, or intranet
+- Do not use Corp-Guest for company work — it provides no access to internal tools
+
+Corp-IoT (for smart devices):
+- Used internally by conference room equipment, printers, and building management devices
+- Not for employee use
+
+---
+
+2. CONNECTING TO CORP-SECURE
+
+Domain-joined Windows laptop:
+Corp-Secure connects automatically when you log in — no action required. If the laptop is new or freshly rebuilt, it may take one login cycle on the office network to receive the Wi-Fi certificate. Sign in, wait 2 minutes, then sign out and back in.
+
+If Corp-Secure does not auto-connect:
+1. Click the Wi-Fi icon in the taskbar
+2. Select Corp-Secure > Connect
+3. If prompted for credentials, enter your corporate email and password
+4. Approve the MFA prompt if requested
+5. If the connection is refused with a certificate error, submit a helpdesk ticket — your device certificate may need to be renewed
+
+Mac (company-managed):
+Corp-Secure is configured via MDM profile and should connect automatically. If it doesn't appear: System Settings > Wi-Fi > Other Networks > select Corp-Secure > enter your corporate credentials when prompted.
+
+Mobile device (company phone via MDM):
+Corp-Secure is pushed via MDM and connects automatically. If not: Settings > Wi-Fi > Corp-Secure > enter corporate credentials.
+
+---
+
+3. TROUBLESHOOTING: NO INTERNET ON CORP-SECURE
+
+Step 1 — Confirm you are connected to Corp-Secure (not Corp-Guest or a nearby network with a similar name)
+Wi-Fi taskbar icon > hover to see the current network name. If connected to Corp-Guest by mistake, click it > Disconnect, then select Corp-Secure.
+
+Step 2 — Forget and reconnect
+Settings > Network & Internet > Wi-Fi > Manage known networks > Corp-Secure > Forget.
+Click the Wi-Fi icon in the taskbar > select Corp-Secure > Connect. Allow up to 60 seconds for the certificate authentication to complete.
+
+Step 3 — Run Windows Network Diagnostics
+Right-click the Wi-Fi icon > "Troubleshoot problems." Windows will run diagnostics and attempt an auto-fix. Common detections: IP address conflict, DNS resolution failure.
+
+Step 4 — Release and renew IP
+Open Command Prompt as Administrator:
+  ipconfig /release
+  ipconfig /renew
+  ipconfig /flushdns
+Wait 30 seconds and test internet access in a browser.
+
+Step 5 — Check for IP address conflict
+Open Command Prompt: run ipconfig /all. Note the IPv4 address. If it starts with 169.254.x.x, it is an APIPA address indicating the laptop failed to obtain an IP from DHCP. This is usually resolved by the release/renew in Step 4. If it persists, call IT at ext. 5500.
+
+Step 6 — Check other devices
+If other colleagues on the same floor have no internet either, there may be a wider network outage. Report to IT at ext. 5500 with your floor and building location.
+
+---
+
+4. TROUBLESHOOTING: SLOW WI-FI IN THE OFFICE
+
+Check signal strength:
+Wi-Fi icon in the taskbar shows bars. Low signal (1–2 bars) causes slow speeds. Move closer to a Wi-Fi access point (access points are ceiling-mounted, typically one per 40–50 square metres). Avoid sitting directly next to large monitors, microwaves, or other electronic equipment that causes interference.
+
+Check for interference:
+2.4 GHz and 5 GHz bands are both available on Corp-Secure. Windows typically selects the best band automatically, but you can force 5 GHz for faster speeds on compatible laptops:
+Device Manager > Network Adapters > right-click your Wi-Fi adapter > Properties > Advanced tab > "Preferred Band" > select "Prefer 5 GHz band."
+
+Run a speed test on-site:
+Open a browser and go to fast.com. Expected in-office speeds on Corp-Secure: 50–300 Mbps depending on location and time of day. If consistently under 10 Mbps, report it to IT with your exact seat location.
+
+---
+
+5. HOME NETWORK RECOMMENDATIONS FOR REMOTE WORKERS
+
+While the company does not support home networks directly, the following setup provides the best experience for remote work:
+
+Recommended minimum speeds:
+- Download: 25 Mbps or higher
+- Upload: 10 Mbps or higher (video calls are upload-intensive)
+- Test your speed at speedtest.net and fast.com
+
+Wired vs. wireless:
+A wired ethernet connection from your laptop to your router is more reliable and faster than Wi-Fi and is strongly recommended for employees on video calls frequently. Many laptops require a USB-C to ethernet adapter (available via Hardware Request — see IT-TG-010).
+
+Reduce VPN bandwidth usage:
+VPN uses split-tunnelling — only company traffic routes through the VPN. This means streaming video, general browsing, and Teams/Outlook (Microsoft 365 services) do not consume VPN bandwidth. No action needed on your part — this is configured automatically.
+
+Router placement:
+Place your router in a central, elevated, open location. Walls, floors, and metal objects reduce signal strength. Avoid placing the router behind a TV or in a cupboard.
+
+---
+
+6. REPORTING A NETWORK ISSUE
+
+For office network issues:
+- Affecting only your device: submit a ticket at helpdesk.company.internal
+- Affecting your entire floor or multiple colleagues: call ext. 5500 immediately and provide the floor, building, and approximate number of affected users
+
+For home network issues:
+- The IT Helpdesk can help diagnose whether the problem is your home network or a company system
+- If the issue is confirmed to be your home router or ISP, you will need to contact your ISP directly — the IT Helpdesk cannot manage home routers or troubleshoot ISP outages
+- Mobile hotspot (phone data) can be used as a temporary backup when your home internet is down
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for network connectivity assistance.
+For urgent widespread office outages, call ext. 5500 immediately rather than submitting a ticket.

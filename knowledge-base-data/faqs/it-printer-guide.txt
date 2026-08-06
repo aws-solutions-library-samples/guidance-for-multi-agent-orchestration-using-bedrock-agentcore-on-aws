@@ -1,0 +1,139 @@
+IT Guide: Printer Setup, Troubleshooting, and Print Policies
+Document ID: IT-TG-007
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide covers connecting to office network printers, printing from home, troubleshooting common print issues, and the company's print policy.
+
+---
+
+1. PRINT POLICY
+
+The company encourages digital-first working to reduce paper waste and printing costs:
+- Print only when necessary — most documents can be reviewed, approved, and signed digitally
+- Use duplex (double-sided) printing by default for multi-page documents
+- Confidential documents must be collected immediately from the printer — do not leave them in output trays
+- Colour printing for internal documents is discouraged; use black and white where colour is not essential
+- Monthly print usage is monitored per employee — excessive printing may be queried by your manager
+
+---
+
+2. OFFICE PRINTERS: AUTOMATIC DEPLOYMENT
+
+Company laptops joined to the domain receive office printers automatically via group policy. Printers are deployed to all employees based on their floor/building assignment in Active Directory.
+
+If your printers have not appeared after logging in and connecting to the office network:
+
+1. Open Command Prompt and run: gpupdate /force
+2. Wait 2 minutes, then check Settings > Bluetooth & devices > Printers & scanners
+3. If printers still do not appear after a gpupdate, restart the Print Spooler service:
+   - Press Win+R > type services.msc > find "Print Spooler" > right-click > Restart
+
+---
+
+3. ADDING A PRINTER MANUALLY
+
+If you need a specific printer not automatically deployed (e.g., a printer on a different floor):
+
+Option A — Via UNC path (fastest):
+1. Settings > Bluetooth & devices > Printers & scanners > "Add a printer or scanner"
+2. Wait for scan to finish; if the printer does not appear, click "The printer that I want isn't listed"
+3. Select "Select a shared printer by name"
+4. Enter the UNC path: \\print-server\[PrinterName] (e.g., \\print-server\Floor4-Canon-C5840)
+5. Full printer directory with all UNC paths: helpdesk.company.internal > "Printer Directory"
+6. Click Next; driver installs automatically; printer added to your device
+
+Option B — Via IP address:
+1. Same steps as Option A up to the "printer isn't listed" screen
+2. Select "Add a printer using an IP address or hostname"
+3. Enter the printer's IP address (available in the Printer Directory)
+4. Click Next; Windows detects and installs the correct driver
+
+Mac:
+1. System Settings > Printers & Scanners > click "+" 
+2. If the printer appears in the list, click it and add
+3. To add by IP: click the globe/IP icon, enter the printer's IP, select AirPrint or the correct driver
+
+---
+
+4. PRINTING CONFIDENTIAL DOCUMENTS: FOLLOW-YOU PRINT
+
+Follow-You Print (also called Secure Print or PIN Print) holds your print job on the server until you release it at the printer, preventing documents sitting uncollected in output trays.
+
+How to use:
+1. Print as normal from any application, selecting any network printer as the destination
+2. At the physical printer, tap or swipe your security badge on the card reader (all company printers have badge readers)
+3. Your pending jobs appear on the printer's touchscreen — select which to print
+4. Jobs not collected within 4 hours are automatically deleted from the queue
+
+If your badge is not recognised at the printer:
+- Tap "PIN Login" and enter your employee ID number
+- Contact helpdesk.company.internal to register your badge with the print system if badge login has never worked
+
+---
+
+5. TROUBLESHOOTING: JOB SENT BUT NOTHING PRINTS
+
+Step 1 — Check the print queue
+Right-click the printer in Settings > Printers & scanners > "Open print queue." If jobs are listed as "Error" or "Deleting":
+- Right-click the stuck job > Cancel
+- Right-click all remaining jobs > Cancel all documents
+- Right-click the printer > "See what's printing" and clear the queue
+
+Step 2 — Restart the Print Spooler
+Press Win+R > services.msc > Print Spooler > right-click > Restart. Resend your print job.
+
+Step 3 — Check if the printer is online
+From the print queue, check the printer status. "Printer offline" usually means:
+- The printer is powered off — check the physical device
+- A paper jam or out-of-paper condition — check the printer's control panel display
+- The network connection to the printer is down — report to IT at ext. 5500 with the printer name and location
+
+Step 4 — Remove and re-add the printer
+Settings > Printers & scanners > select the printer > Remove. Then add it again using the steps in Section 3.
+
+---
+
+6. TROUBLESHOOTING: POOR PRINT QUALITY
+
+Faded or streaky output:
+- Toner/ink may be low — check the printer's control panel or web interface for supply levels. Report low toner to Facilities (ext. 4600) — employees do not replace toner themselves.
+- Run the printer's built-in print quality diagnostic (available on the control panel touchscreen under Maintenance > Print Quality Report)
+
+Incorrect colours or misaligned text:
+- Print a test page: right-click the printer > Printer properties > Print Test Page
+- If the test page also has issues, report to IT — the printer may need servicing
+
+Lines or marks on every page:
+- The scanner glass or paper path may be dirty — report to Facilities for cleaning
+- If you can reproduce the issue consistently, photograph the output and submit a ticket at helpdesk.company.internal with the photo attached
+
+---
+
+7. PRINTING FROM HOME
+
+The company does not provide home printers or reimburse personal printing for standard remote workers.
+
+Options for home printing:
+- Printix cloud print (printix.company.com): upload a document from home, collect the print at any office printer on your next visit. Supported formats: PDF, Word, Excel, PowerPoint, image files.
+- PDF workflows: most documents requiring signatures can use Adobe Sign or Microsoft's built-in signature feature — you do not need to print to sign
+
+If your role genuinely requires a home printer, discuss with your manager and submit a Hardware Request (IT-TG-010) for manager and IT review.
+
+---
+
+8. MOBILE PRINTING
+
+To print from a company mobile device:
+- iOS and Android: open the document, tap Share > Print. On the same Wi-Fi as an office printer, AirPrint (iOS) or Google Cloud Print/Mopria (Android) will discover compatible printers automatically.
+- Follow-You print via badge release still applies at the printer.
+- For mobile printing issues, submit a ticket at helpdesk.company.internal.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for printer support.
+Report paper jams, low toner, or printer hardware issues to Facilities at ext. 4600.

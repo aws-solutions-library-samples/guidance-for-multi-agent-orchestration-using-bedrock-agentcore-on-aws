@@ -1,0 +1,141 @@
+IT Guide: Multi-Factor Authentication (MFA) Setup and Management
+Document ID: IT-TG-003
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+Multi-Factor Authentication (MFA) is mandatory for all employees. It provides a second layer of security beyond your password, protecting company accounts even if your password is compromised. This guide covers initial setup, managing your MFA devices, common issues, and what to do if you lose access to your MFA device.
+
+---
+
+1. WHY MFA IS REQUIRED
+
+Password-only authentication is the single largest cause of account breaches. MFA eliminates the vast majority of credential-based attacks because an attacker who obtains your password still cannot log in without your second factor. The company's security policy requires MFA on all corporate accounts with no exceptions.
+
+---
+
+2. RECOMMENDED MFA METHOD: MICROSOFT AUTHENTICATOR APP
+
+The Microsoft Authenticator app is the company's preferred MFA method. It provides push notifications (the easiest to use) and time-based one-time passwords (TOTP) as a fallback.
+
+Initial setup:
+
+Step 1 — Download the app
+iOS: App Store > search "Microsoft Authenticator" > Install
+Android: Google Play > search "Microsoft Authenticator" > Install
+
+Step 2 — Register the app with your corporate account
+1. On your laptop or desktop, go to mysignins.microsoft.com
+2. Sign in with your corporate email and password
+3. Click "Security info" > "Add sign-in method" > select "Authenticator app" > Next
+4. Click "Next" on the "Set up your account" page — the QR code screen appears
+5. In the Authenticator app on your phone: tap "+" (Add account) > "Work or school account" > "Scan a QR code"
+6. Point your phone camera at the QR code on your laptop screen
+7. Your account appears in the Authenticator app
+8. Back on the laptop: click "Next" > approve the test notification that appears on your phone
+9. Click "Done" — setup is complete
+
+Step 3 — Test it
+Sign out of all Microsoft services and sign back in. You will receive a push notification on your phone asking you to approve the sign-in. Tap "Approve."
+
+---
+
+3. ALTERNATIVE MFA METHODS
+
+If you do not have a smartphone or prefer an alternative method:
+
+SMS / Phone call:
+1. Go to mysignins.microsoft.com > Security info > Add method > "Phone"
+2. Enter your mobile number and choose SMS or call
+3. Enter the verification code sent to your phone
+Note: SMS is less secure than the Authenticator app and should only be used as a backup or where the app is not feasible.
+
+Hardware token (FIDO2 security key):
+Available for employees who cannot use a smartphone. Examples: YubiKey 5 series. Request via helpdesk.company.internal > "Hardware Token Request" (requires manager approval). Setup is completed by IT in person.
+
+Backup email (for password reset only, not login MFA):
+Add a personal email as a backup in mysignins.microsoft.com > Security info > Add method > "Email." This is used for self-service password reset only, not for MFA at login.
+
+---
+
+4. MANAGING YOUR MFA METHODS
+
+View and manage all registered methods at mysignins.microsoft.com > Security info.
+
+Add a new method: click "Add sign-in method" and follow prompts.
+
+Remove a method: click the "Delete" link next to the method. Note — you must always have at least two active methods registered to maintain access to SSPR.
+
+Change default method: click "Change" next to "Default sign-in method" and select your preferred option.
+
+Recommended configuration:
+- Primary: Microsoft Authenticator app (push notifications)
+- Backup: SMS to your personal mobile number
+- Optional: Hardware token for high-security scenarios
+
+---
+
+5. USING MFA AT LOGIN
+
+Standard login flow:
+1. Enter your corporate email and password
+2. A push notification appears on your registered phone: "Are you trying to sign in?"
+3. Review the details shown (application, location, device) — if you did NOT initiate this, tap "No, it's not me" and immediately contact security@company.com
+4. Tap "Yes" (or "Approve") to complete sign-in
+
+Number matching (enhanced security prompt):
+For certain sign-ins you will see a two-digit number on the login screen. Enter that same number in the Authenticator app when prompted. This prevents push notification fatigue attacks.
+
+If you don't receive the push notification:
+- Ensure your phone has an internet connection and notifications are enabled for the Authenticator app
+- Tap "I can't use my Microsoft Authenticator app right now" on the login prompt
+- Choose "Use a verification code" — open the Authenticator app and enter the 6-digit rotating code shown for your account
+- Or choose "Text +XXX-XXXX" to receive an SMS code instead
+
+---
+
+6. NEW PHONE OR LOST PHONE
+
+Getting a new phone:
+Before switching phones, add the new phone as a second device in mysignins.microsoft.com > Security info while you still have the old phone. Follow the same setup steps in Section 2. After confirming the new phone works, remove the old phone's entry.
+
+Lost or stolen phone:
+1. Contact IT immediately at ext. 5500 — they will temporarily disable MFA on your account and issue a bypass code
+2. If your lost phone is a company device, also contact IT Security (security@company.com) to initiate remote wipe
+3. Sign in using your bypass code and immediately register a new MFA method
+4. Remove the lost phone's Authenticator registration from mysignins.microsoft.com > Security info
+
+Do not wait to report a lost phone — an unregistered MFA device is a security risk.
+
+---
+
+7. MFA FATIGUE ATTACKS (PUSH SPAM)
+
+If you receive repeated unexpected MFA push notifications you did not initiate:
+1. Do NOT approve them — tap "No, it's not me" on each notification
+2. Call IT Security immediately at security@company.com or ext. 5500
+3. Change your password immediately via Ctrl+Alt+Delete > Change password
+4. IT will review the sign-in logs and take action
+
+Attackers sometimes bombard users with push notifications hoping the user approves one to make them stop. Never approve a push notification unless you are actively signing in right now.
+
+---
+
+8. CONDITIONAL ACCESS: WHEN MFA IS REQUIRED
+
+MFA is required at every sign-in without exception for:
+- All Microsoft 365 applications (Outlook, Teams, OneDrive, SharePoint)
+- The HR portal and all internal web applications
+- VPN (AnyConnect)
+- Remote Desktop connections
+- Any cloud-based service using company SSO
+
+Trusted devices: Frequently used company-managed devices may be marked as trusted, reducing MFA frequency (you will still be prompted at least once every 30 days from a trusted device, or immediately if your location or device changes).
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for MFA assistance.
+For MFA-related security incidents: security@company.com or ext. 5500 (24/7 for emergencies).

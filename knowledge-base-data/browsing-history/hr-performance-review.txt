@@ -1,0 +1,145 @@
+Policy Title: Performance Review and Appraisal Policy
+Policy ID: HR-POL-003
+Effective Date: 2024-01-01
+Last Reviewed: 2024-09-30
+Audience: All Employees, Managers
+Department: Human Resources
+Country: United States
+
+---
+
+1. OVERVIEW
+
+This policy describes the company's performance review process, including review cycles, the self-assessment process, rating scales, calibration, and the link between performance and compensation. Regular performance reviews ensure employees receive clear feedback, have goals aligned to business objectives, and understand their development trajectory.
+
+---
+
+2. REVIEW CYCLES
+
+The company conducts two formal performance reviews per year:
+
+Mid-Year Review (July):
+- Informal check-in focused on progress against H1 goals
+- Opportunity to adjust H2 goals based on business changes
+- No formal rating assigned; narrative feedback only
+- Duration: 30-minute 1:1 between employee and manager
+
+Year-End Review (December):
+- Full formal review covering the entire calendar year
+- Performance rating assigned (see Section 5)
+- Compensation review tied to year-end ratings (see Section 6)
+- Duration: 60-minute structured review meeting
+
+In addition to formal reviews, managers are expected to hold monthly 1:1 meetings with each direct report for ongoing feedback and coaching. These are not formal reviews but form the foundation for formal appraisals.
+
+---
+
+3. GOAL SETTING
+
+Annual goals are set in January each year using the SMART framework (Specific, Measurable, Achievable, Relevant, Time-bound). Each employee should have:
+
+- 3–5 primary performance goals aligned to their role and team priorities
+- At least 1 development goal focused on a skill, competency, or career objective
+- Goals documented in the HR portal by January 31 each year
+
+Goals should be agreed between the employee and manager. If there is disagreement, the skip-level manager (manager's manager) may be consulted to mediate.
+
+Mid-year goal adjustments:
+- Goals may be modified at the mid-year review if business priorities have materially changed
+- Modifications must be documented in the HR portal and approved by the manager
+
+---
+
+4. SELF-ASSESSMENT
+
+Employees are required to complete a self-assessment before each formal review. The self-assessment asks employees to:
+
+- Rate their own progress against each goal (Exceeded / Met / Partially Met / Not Met)
+- Provide evidence and examples for each rating
+- Identify key achievements from the review period
+- Describe development areas and learning completed
+- Share feedback on any barriers or support needed
+
+Self-assessments must be submitted in the HR portal at least 5 business days before the scheduled review meeting. Managers review the self-assessment before writing their own assessment.
+
+---
+
+5. PERFORMANCE RATINGS
+
+Year-end reviews result in one of five ratings:
+
+| Rating | Description |
+|---|---|
+| 5 – Exceptional | Consistently exceeded all goals; made extraordinary contributions beyond the role |
+| 4 – Exceeds Expectations | Exceeded most goals; delivered results above what was required |
+| 3 – Meets Expectations | Met all goals; delivered solid, reliable performance in line with role requirements |
+| 2 – Partially Meets Expectations | Met some but not all goals; performance gaps identified |
+| 1 – Does Not Meet Expectations | Failed to meet most or all goals; performance improvement plan required |
+
+Ratings of 1 or 2 trigger the Performance Improvement Plan (PIP) process (see HR-POL-010).
+
+---
+
+6. CALIBRATION
+
+Before ratings are communicated to employees, managers within the same business unit participate in a calibration session facilitated by HR. The purpose of calibration is to:
+
+- Ensure consistency of ratings across teams
+- Prevent grade inflation or compression
+- Align ratings with business performance and individual contribution
+- Confirm that any rating of 1 or 5 is well-evidenced
+
+The calibration session occurs in late November / early December. Final ratings are approved by the HR Business Partner before communication to employees.
+
+---
+
+7. COMPENSATION LINK
+
+Year-end performance ratings directly inform salary increases and bonus payouts for the following year:
+
+| Rating | Merit Increase Eligibility | Bonus Payout |
+|---|---|---|
+| 5 – Exceptional | Up to 8% | 120% of target |
+| 4 – Exceeds Expectations | Up to 5% | 110% of target |
+| 3 – Meets Expectations | Up to 3% | 100% of target |
+| 2 – Partially Meets | 0% | 50% of target |
+| 1 – Does Not Meet | 0% | 0% of target |
+
+Actual increases are subject to budget availability and are not guaranteed. Compensation changes effective March 1 of the following year.
+
+---
+
+8. PROBATIONARY REVIEWS
+
+New employees serve a 90-day probationary period. A probationary review is conducted at the end of the 90-day period. The outcomes are:
+
+- Satisfactory: Probation passed; employee confirmed in role
+- Unsatisfactory: Probation extended by up to 30 days with specific improvement targets, or employment ended
+
+Probationary reviews use the same self-assessment and manager assessment format but do not feed into the annual compensation cycle.
+
+---
+
+9. APPEALING A RATING
+
+Employees who disagree with their year-end rating may raise a formal appeal within 10 business days of receiving the rating. The appeal process:
+
+1. Employee submits a written appeal to HR via hr@company.com with supporting evidence
+2. HR reviews the appeal and consults the manager's manager (skip-level)
+3. Decision communicated within 15 business days
+4. Skip-level decision is final
+
+---
+
+10. MANAGER RESPONSIBILITIES
+
+Managers are responsible for:
+- Setting clear, documented goals with each direct report by January 31
+- Providing timely, specific feedback throughout the year
+- Completing manager assessments in the HR portal before the review meeting
+- Conducting reviews in a professional, private, and constructive manner
+- Following up on development commitments made during reviews
+
+---
+
+Contact HR at hr@company.com or extension 4400 for questions about the performance review process.

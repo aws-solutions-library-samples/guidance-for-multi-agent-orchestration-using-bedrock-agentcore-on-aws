@@ -1,0 +1,139 @@
+IT Guide: VPN Access and Configuration
+Document ID: IT-TG-004
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+The company uses Cisco AnyConnect Secure Mobility Client as its corporate VPN. VPN is required when working remotely and accessing any internal company resources including the HR portal, intranet, file shares, internal web applications, and printers. This guide covers installation, connection, troubleshooting, and VPN policy.
+
+---
+
+1. VPN POLICY
+
+When VPN is required:
+- Any access to internal systems from outside the office network (home, hotel, café, co-working space)
+- Remote Desktop connections to office workstations or internal servers
+- Access to internal file shares (mapped network drives)
+- Use of company intranet sites (hr.company.internal, helpdesk.company.internal, etc.)
+- Any sensitive data access on a network you do not control
+
+When VPN is NOT required:
+- Microsoft 365 cloud services (Outlook web, Teams, OneDrive, SharePoint Online) — these are accessible directly without VPN
+- Public company websites
+- Zoom or other approved external collaboration tools
+
+Split tunnelling: The VPN uses split tunnelling, meaning only traffic destined for internal company systems routes through the VPN. General internet browsing routes directly through your local network for better performance. This is by design — do not attempt to disable it.
+
+---
+
+2. INSTALLING CISCO ANYCONNECT
+
+Step 1: Download the installer
+Go to software.company.internal > "Remote Access Tools" > download "Cisco AnyConnect VPN Client" for your operating system (Windows 10/11 or macOS 12+).
+
+Note: You must be on the office network or have an existing VPN connection to access software.company.internal. First-time remote setup? Contact IT at helpdesk@company.com and request the installer via email — IT will send a direct download link.
+
+Step 2: Run the installer
+Windows: Right-click the .exe file > "Run as administrator." Accept the licence agreement. Select "VPN" as the component to install (deselect others unless specifically instructed). Click Install.
+
+macOS: Open the .dmg file. Double-click the .pkg installer. Follow the prompts. You will be asked to approve a system extension — go to System Settings > Privacy & Security > allow the Cisco extension. Restart if prompted.
+
+Step 3: Configure the VPN server address
+Open AnyConnect. In the connection field, type: vpn.company.com
+Click the settings gear icon > "Preferences" — verify "Block connections to untrusted servers" is checked.
+
+---
+
+3. CONNECTING TO THE VPN
+
+1. Open Cisco AnyConnect (taskbar icon or Start menu)
+2. Confirm the server address shows vpn.company.com
+3. Click Connect
+4. Enter your corporate email address (username field)
+5. Enter your corporate password
+6. Approve the MFA push notification in the Microsoft Authenticator app (or enter the SMS code)
+7. AnyConnect shows "VPN: Connected" with a padlock icon in the taskbar
+8. You can now access internal resources
+
+Tip: You can configure AnyConnect to start automatically at Windows startup — right-click the AnyConnect taskbar icon > Preferences > check "Start AnyConnect on system startup."
+
+---
+
+4. DISCONNECTING FROM THE VPN
+
+Right-click the AnyConnect padlock icon in the taskbar > Disconnect.
+
+Always disconnect VPN when you are done working or when you return to the office network — the VPN client detects when you are on the corporate Wi-Fi and automatically stays inactive on the office network.
+
+---
+
+5. COMMON ERROR MESSAGES AND FIXES
+
+"Login failed" or "Authentication failed":
+- Your password or MFA may have expired or changed
+- Verify credentials by logging in to portal.office.com in a browser
+- Ensure you are approving the MFA prompt within 60 seconds of it appearing
+- If your password recently expired, reset it first (see IT-TG-002)
+
+"Unable to contact VPN server vpn.company.com":
+- Check general internet connectivity: can you open a public website in a browser?
+- Check the IT Status page at status.company.com (accessible without VPN) for any reported outages
+- If no outage is shown: try from a different network (phone hotspot) to rule out a local network issue
+
+"AnyConnect was not able to establish a connection to the specified secure gateway":
+- Check your home router's VPN passthrough settings — some routers block IPSec or SSL VPN protocols
+- Try connecting via your phone's mobile hotspot as a test
+- Restart your home router and attempt again
+- If the issue persists: contact IT at ext. 5500
+
+"The certificate on the secure gateway is invalid":
+- Your device clock is wrong — verify date, time, and time zone in system settings and sync
+- If the clock is correct, the SSL certificate may be temporarily invalid during a planned renewal — check status.company.com
+
+"VPN establishment capability from a remote desktop is disabled":
+- You cannot launch AnyConnect from within an RDP session — this is a security policy restriction
+- Start AnyConnect on the local machine before initiating any RDP sessions
+
+---
+
+6. VPN NOT NEEDED: MICROSOFT 365 DIRECT ACCESS
+
+The following services do not require VPN and can be accessed from any internet connection:
+
+| Service | URL |
+|---|---|
+| Outlook Web | mail.company.com |
+| Microsoft Teams | teams.microsoft.com |
+| SharePoint / OneDrive | company.sharepoint.com |
+| Microsoft 365 portal | portal.office.com |
+| Status page | status.company.com |
+| Citrix (alternative to VPN for desktop apps) | citrix.company.com |
+
+---
+
+7. CITRIX: ALTERNATIVE REMOTE ACCESS
+
+Citrix provides browser-based access to a virtual desktop and common applications without requiring the AnyConnect client. Use Citrix if:
+- You cannot install AnyConnect (e.g., on a managed device where you lack admin rights)
+- You are on a network that blocks VPN protocols
+- You are using a personal device not enrolled in MDM
+
+Access Citrix: go to citrix.company.com, sign in with corporate credentials + MFA, and launch the virtual desktop or individual application. Performance may be slightly lower than native VPN but all internal systems are accessible.
+
+---
+
+8. REPORTING A VPN SECURITY CONCERN
+
+If you believe your VPN credentials have been compromised:
+1. Disconnect from VPN immediately
+2. Change your corporate password (see IT-TG-002)
+3. Contact IT Security at security@company.com with the subject "Potential credential compromise"
+4. Do not reconnect to VPN until IT Security confirms it is safe to do so
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for VPN support.
+For VPN outages affecting multiple users: check status.company.com first before calling.

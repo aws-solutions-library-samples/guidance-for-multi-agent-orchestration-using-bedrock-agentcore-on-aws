@@ -1,186 +1,219 @@
-Troubleshooting Guide
+IT Helpdesk Troubleshooting Guide
+Document ID: IT-TG-001
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+This guide provides step-by-step troubleshooting procedures for the most common IT issues reported by employees. Work through each section in order before submitting a helpdesk ticket.
 
 ---
 
-Product Name: ZenSound Wireless Headphones  
-Category: Headphones  
-Issue ID: HD001  
-Common Problems:  
-1. Bluetooth connection issues  
-   - Suggested Solution: Reset the Bluetooth connection on both devices and try reconnecting.  
-2. Battery drains quickly  
-   - Suggested Solution: Charge fully before use and avoid high-volume playback.  
-3. Audio quality is poor  
-   - Suggested Solution: Ensure no interference from other devices and update firmware if available.  
+SECTION 1: LAPTOP WON'T BOOT OR IS VERY SLOW TO START
+
+Issue: Laptop powers on but takes more than 5 minutes to reach the desktop, or shows a spinning cursor/loading screen indefinitely.
+
+Step 1 — Check for pending updates
+Windows update can cause slow startups when applying changes. Wait 10 minutes on the loading screen before taking any action. If it resolves on its own, the update was completing.
+
+Step 2 — Hard restart
+Hold the power button for 10 seconds until the device shuts off. Wait 30 seconds. Press the power button once to restart. This clears temporary states that cause slow starts.
+
+Step 3 — Check startup programmes
+Once logged in: Task Manager (Ctrl+Shift+Esc) > Startup tab. Disable any non-essential applications (anything not from Microsoft, your security software, or company-approved tools). Restart and test.
+
+Step 4 — Check available disk space
+Laptops with less than 10% free disk space start and run slowly. Open File Explorer > right-click C: drive > Properties. If under 10% free:
+- Empty the Recycle Bin
+- Clear the Downloads folder
+- Run Disk Cleanup: search "Disk Cleanup" in Start menu, select C: drive, check all boxes, click OK
+- Move large files to OneDrive
+
+Step 5 — Check for malware
+Open Microsoft Defender: Start > Windows Security > Virus & Threat Protection > Quick Scan. If threats are found, follow the on-screen instructions and call ext. 5500.
+
+Step 6 — If none of the above resolves the issue
+Submit a ticket at helpdesk.company.internal with: your laptop model, Windows version (Settings > System > About), and a description of when the slowness started.
 
 ---
 
-Product Name: VitaFit Smartwatch  
-Category: Watch  
-Issue ID: SW001  
-Common Problems:  
-1. Screen is unresponsive  
-   - Suggested Solution: Perform a factory reset. Follow instructions in the user manual.  
-2. Syncing issues with the mobile app  
-   - Suggested Solution: Reinstall the app and reconnect the watch.  
-3. Inaccurate step tracking  
-   - Suggested Solution: Ensure the watch is secured properly on your wrist.  
+SECTION 2: CANNOT CONNECT TO COMPANY WI-FI
+
+Issue: Laptop shows connected to Wi-Fi but no internet access, or fails to connect to the corporate SSID entirely.
+
+Step 1 — Verify you are connecting to the correct network
+Corporate SSID: Corp-Secure (requires certificate-based authentication for domain-joined devices)
+Guest SSID: Corp-Guest (for personal devices; no access to internal systems)
+
+If your device does not automatically connect to Corp-Secure, it may not be domain-joined. Contact the helpdesk to diagnose.
+
+Step 2 — Forget and reconnect
+Windows: Settings > Network & Internet > Wi-Fi > Manage known networks > find Corp-Secure > Forget. Then reconnect from the Wi-Fi taskbar icon.
+Mac: System Settings > Wi-Fi > click "i" next to Corp-Secure > Forget This Network. Reconnect.
+
+Step 3 — Renew your IP address
+Windows: Open Command Prompt as Administrator. Run:
+  ipconfig /release
+  ipconfig /renew
+  ipconfig /flushdns
+Restart Outlook/browser and test.
+
+Step 4 — Check the wireless adapter driver
+Device Manager > Network Adapters > right-click your wireless adapter > Update driver > Search automatically. Restart after update.
+
+Step 5 — Rule out the access point
+Move to a different part of the office and attempt to reconnect. If it works elsewhere, report the specific access point location to facilities at ext. 4600.
+
+Step 6 — If the issue persists
+Call ext. 5500 with your laptop's MAC address (ipconfig /all > find "Physical Address" for the Wi-Fi adapter) to allow the helpdesk to check the network access control (NAC) system.
 
 ---
 
-Product Name: SonicWave Bluetooth Speaker  
-Category: Speaker  
-Issue ID: SP001  
-Common Problems:  
-1. Low audio quality  
-   - Suggested Solution: Adjust audio settings and avoid interference.  
-2. Battery life is short  
-   - Suggested Solution: Fully charge before use and limit volume level.  
-3. Speaker won’t turn on  
-   - Suggested Solution: Perform a reset by holding the power button for 10 seconds.  
+SECTION 3: REMOTE DESKTOP NOT CONNECTING
+
+Issue: Cannot connect to an office workstation or a server via Remote Desktop Protocol (RDP), getting "cannot connect to the remote computer" or credential errors.
+
+Step 1 — Verify VPN is connected
+RDP to internal machines requires the VPN to be active. Check the AnyConnect icon in your taskbar shows a padlock (connected). If not, connect to the VPN first (see IT-TG-004).
+
+Step 2 — Confirm the correct machine name or IP address
+Machine names follow the format: COMP-[FLOORLETTER][DESKNUMBER] (e.g., COMP-B042). If using an IP address, verify it is still valid — IP addresses can change. Use the machine name where possible.
+
+Step 3 — Verify Remote Desktop is enabled on the target machine
+This must be configured in advance by IT. If you have not previously connected to this machine, submit a Remote Desktop Access Request via helpdesk.company.internal. IT will enable RDP and whitelist your account within 2 business days.
+
+Step 4 — Check credentials
+When prompted:
+- Username: COMPANY\firstname.lastname (domain prefix required)
+- Password: your current corporate password
+- Do NOT save the password on shared or personal machines
+
+If you receive "your credentials did not work" after a recent password change: close the RDP prompt, open Credential Manager (search in Start), remove any saved entries for that machine, and reconnect.
+
+Step 5 — Firewall or network block
+If connecting from outside the office, ensure VPN is fully connected and your home firewall is not blocking outbound port 3389. If your ISP blocks RDP, use the company's Citrix gateway instead (citrix.company.com — no VPN required).
+
+Step 6 — Target machine may be powered off or sleeping
+RDP requires the target machine to be powered on. If the machine is in the office, contact your office facilities manager or a colleague to physically wake it. IT can also trigger Wake-on-LAN remotely — call ext. 5500 with the machine name.
 
 ---
 
-Product Name: SoundSphere Pro Headphones  
-Category: Headphones  
-Issue ID: HD002  
-Common Problems:  
-1. Noise-canceling isn’t effective  
-   - Suggested Solution: Ensure proper fit and update firmware.  
-2. Discomfort after prolonged use  
-   - Suggested Solution: Adjust fit or take breaks between use.  
-3. Connection drops frequently  
-   - Suggested Solution: Reset Bluetooth settings on both devices.  
+SECTION 4: VPN CONNECTION ISSUES
+
+Document ID: IT-TG-004
+Issue: Cisco AnyConnect fails to connect, shows error, or frequently drops the connection.
+
+Step 1 — Verify your internet connection
+Disconnect from VPN and test general internet access (open a browser, go to google.com). If you have no internet at all, VPN cannot connect — fix the underlying connection first (see Section 2 for Wi-Fi, or reboot your home router).
+
+Step 2 — Check AnyConnect error message
+Common messages and fixes:
+
+"Login failed" — Your corporate password or MFA may have changed. Try logging in via account.company.internal to confirm credentials are working. Ensure you approve the MFA push notification within 60 seconds.
+
+"Unable to contact the VPN server" — This typically means the AnyConnect client is outdated or the VPN endpoint is temporarily unavailable. Check IT Status page at status.company.internal. If no outage is shown, proceed to Step 3.
+
+"The certificate on the secure gateway is invalid" — Your system date/time may be incorrect. Verify your laptop's clock shows the correct date, time, and time zone. Sync time: Settings > Time & Language > sync now.
+
+"VPN establishment capability from a remote desktop is disabled" — You cannot connect to VPN from within an active Remote Desktop session due to security policy. Initiate AnyConnect from a direct login session, not via RDP.
+
+Step 3 — Reinstall AnyConnect
+Download the latest installer from software.company.internal > "Remote Access Tools." Uninstall the existing AnyConnect via Control Panel > Programs. Restart the laptop. Install the freshly downloaded version. Attempt to reconnect.
+
+Step 4 — Test from a mobile hotspot
+Temporarily switch to your phone's hotspot. If VPN connects successfully from the hotspot but not your home network, your home router or ISP is blocking VPN traffic (UDP port 443 or IPSec protocols). Options: configure your router to allow VPN passthrough (consult your router documentation), or use the Citrix gateway as an alternative (citrix.company.com).
+
+Step 5 — Persistent drops mid-session
+If VPN connects but drops every 10–30 minutes:
+- Set your power settings to prevent the network adapter from sleeping: Device Manager > Network Adapters > right-click adapter > Properties > Power Management > uncheck "Allow the computer to turn off this device to save power"
+- Check for AnyConnect profile updates — reinstalling per Step 3 usually pulls the latest profile
 
 ---
 
-Product Name: TrackMaster Smartwatch  
-Category: Watch  
-Issue ID: SW002  
-Common Problems:  
-1. GPS not accurate  
-   - Suggested Solution: Ensure GPS is turned on and recalibrate if needed.  
-2. Heart rate sensor not working  
-   - Suggested Solution: Clean the sensor and ensure proper wrist placement.  
-3. Battery drains quickly  
-   - Suggested Solution: Disable GPS when not in use and reduce screen brightness.  
+SECTION 5: OUTLOOK NOT RECEIVING OR SENDING EMAIL
+
+Issue: Emails stuck in outbox, not appearing in inbox, or error when sending.
+
+Step 1 — Check the connection indicator
+Outlook status bar (bottom right): should show "Connected to Microsoft Exchange." If it shows "Working Offline" or "Trying to connect":
+- Click the status bar indicator > "Work Offline" to toggle it off
+- If still not connecting, verify your internet and VPN connection
+
+Step 2 — Check outbox for stuck messages
+A message stuck in the Outbox can block all subsequent sending. Open the Outbox folder. If a stuck message exists:
+- Right-click it > Move to Drafts
+- Edit the message (remove and re-add attachments if they are large)
+- Resend
+
+Large attachments are the most common cause. The maximum attachment size is 25 MB. Use OneDrive links for larger files.
+
+Step 3 — Check if the issue is server-side
+Go to mail.company.com in a browser. If email works in the browser but not the desktop client, the issue is with the Outlook installation, not the server.
+
+Step 4 — Repair the Outlook profile
+Control Panel > Mail > Show Profiles > select your profile > Properties > Email Accounts > select your account > Repair. Follow the prompts. Restart Outlook after repair.
+
+Step 5 — Clear the Outlook cache
+Close Outlook. Navigate to: C:\Users\[YourUsername]\AppData\Local\Microsoft\Outlook. Delete the .ost file (offline data file). Reopen Outlook — it will rebuild the cache from the server (this may take several minutes for large mailboxes).
+
+Step 6 — Recreate the Outlook profile
+If repair doesn't fix it: Control Panel > Mail > Show Profiles > Add (new profile with your corporate email). Set it as default. Restart Outlook. This is the most reliable fix for stubborn Outlook issues.
 
 ---
 
-Product Name: ThunderBolt Speaker  
-Category: Speaker  
-Issue ID: SP002  
-Common Problems:  
-1. Bass quality is lacking  
-   - Suggested Solution: Adjust equalizer settings and ensure device compatibility.  
-2. Speaker isn’t charging  
-   - Suggested Solution: Use the original charger or try another USB cable.  
-3. Sound cuts out intermittently  
-   - Suggested Solution: Move the speaker closer to the connected device.  
+SECTION 6: MICROSOFT TEAMS ISSUES
+
+Issue: Teams not loading, crashes on open, or persistent audio/video problems.
+
+Teams won't open or crashes immediately:
+
+Step 1 — Clear Teams cache
+Fully quit Teams (right-click the Teams icon in the system tray > Quit). Navigate to: %appdata%\Microsoft\Teams (paste this into the Windows Explorer address bar). Delete the contents of these folders (not the folders themselves): Cache, blob_storage, databases, GPUCache, IndexedDB, Local Storage, tmp. Reopen Teams.
+
+Step 2 — Sign out and sign back in
+Teams > click your profile picture > Sign out. Reopen Teams and sign in with your corporate email.
+
+Step 3 — Repair the Teams installation
+Settings > Apps > Microsoft Teams > Advanced options > Repair. If Repair doesn't help, select Reset.
+
+Step 4 — Reinstall Teams
+Uninstall via Control Panel > Programs. Download the latest installer from software.company.internal or teams.microsoft.com. Install and sign in.
+
+Audio not working in calls:
+1. Teams > Settings (Ctrl+comma) > Devices — verify the correct speaker and microphone are selected
+2. Test audio: click "Make a test call" to hear a recording of your own voice
+3. Check Windows sound settings: right-click the speaker icon > Sound settings — ensure the correct device is set as default and volume is not at zero or muted
+4. Check that Teams has microphone permission: Windows Settings > Privacy > Microphone — ensure Teams is allowed
+
+Camera not working in calls:
+1. Teams > Settings > Devices — verify the correct camera is selected; click "Preview" to confirm it shows an image
+2. Check that no other application is using the camera (Zoom, browser-based video call, etc.)
+3. Check camera permissions: Windows Settings > Privacy > Camera — ensure Teams is allowed
+4. If using an external USB camera: unplug and reconnect; try a different USB port
 
 ---
 
-Product Name: ProMax Laptop  
-Category: Computer  
-Issue ID: PC001  
-Common Problems:  
-1. Overheating during heavy use  
-   - Suggested Solution: Ensure proper ventilation, and consider using a cooling pad.  
-2. Slow performance over time  
-   - Suggested Solution: Clear unnecessary files and update software regularly.  
-3. Battery drains quickly  
-   - Suggested Solution: Reduce screen brightness and close background apps.  
+SECTION 7: DEVICE ENROLLMENT AND MDM
+
+Issue: Cannot access company resources on a personal device, or device is not compliant with company policy.
+
+Step 1 — Enrol in Microsoft Intune (MDM)
+Go to portal.company.internal/enrol from your personal device. Sign in with your corporate credentials and follow the enrolment prompts. The Company Portal app will be installed to manage the device's compliance status.
+
+Step 2 — Check compliance status
+Open the Company Portal app > Devices > select your device > Check device status. Non-compliant devices are blocked from accessing company resources. Common compliance issues and fixes:
+
+"Device requires a PIN or password" — Go to your device's security settings and set a PIN (minimum 6 digits) or biometric lock.
+
+"OS version is out of date" — Update your device OS to the latest version. iOS: Settings > General > Software Update. Android: Settings > System > Software Update.
+
+"Device encryption is required" — iOS: encryption is automatic if a passcode is set. Android: Settings > Security > Encryption (varies by manufacturer). Note: full encryption may take 1–2 hours.
+
+"BitLocker not enabled" (Windows): Control Panel > BitLocker Drive Encryption > Turn on BitLocker for C: drive. IT can assist with recovery key storage.
+
+Step 3 — Re-sync after making compliance changes
+Open Company Portal > Devices > select your device > Sync. Wait 5 minutes and check status again. If the device still shows non-compliant after syncing, submit a ticket at helpdesk.company.internal.
 
 ---
 
-Product Name: UltraBook Pro Laptop  
-Category: Computer  
-Issue ID: PC002  
-Common Problems:  
-1. System lag or delay  
-   - Suggested Solution: Close unnecessary applications and free up storage.  
-2. Issues with Bluetooth pairing  
-   - Suggested Solution: Reset Bluetooth settings and retry.  
-3. Limited battery life  
-   - Suggested Solution: Reduce screen brightness and disable unnecessary services.  
-
----
-
-Product Name: GigaBook Gaming Laptop  
-Category: Computer  
-Issue ID: PC003  
-Common Problems:  
-1. Laptop overheats during gaming  
-   - Suggested Solution: Use a cooling pad and check fan settings.  
-2. Game graphics lag  
-   - Suggested Solution: Lower graphics settings for better performance.  
-3. Battery drains quickly  
-   - Suggested Solution: Play games while connected to the power adapter.  
-
----
-
-Product Name: FlexTab Convertible Laptop  
-Category: Computer  
-Issue ID: PC004  
-Common Problems:  
-1. Touchscreen unresponsive  
-   - Suggested Solution: Restart the device and calibrate the screen.  
-2. Battery drains quickly in tablet mode  
-   - Suggested Solution: Reduce screen brightness and close background apps.  
-3. Hinge feels loose  
-   - Suggested Solution: Contact support for hinge adjustments or repairs.  
-
----
-
-Product Name: Nova 5G Smartphone  
-Category: Phone  
-Issue ID: PH001  
-Common Problems:  
-1. Battery drains faster than expected  
-   - Suggested Solution: Limit background apps and reduce screen brightness.  
-2. Network connectivity issues  
-   - Suggested Solution: Restart the device or reset network settings.  
-3. Phone overheating  
-   - Suggested Solution: Avoid heavy apps in succession and keep software up to date.  
-
----
-
-Product Name: Alpha One 5G  
-Category: Phones  
-Issue ID: PH002  
-Common Problems:  
-1. Camera issues or blurry photos  
-   - Suggested Solution: Clean the lens and update the camera app.  
-2. Storage fills up quickly  
-   - Suggested Solution: Backup files and delete unnecessary apps.  
-3. Charging problems  
-   - Suggested Solution: Use the original charger and avoid third-party adapters.  
-
----
-
-Product Name: Eclipse X Smartphone  
-Category: Phones  
-Issue ID: PH003  
-Common Problems:  
-1. SIM card not detected  
-   - Suggested Solution: Reinsert the SIM card and restart the device.  
-2. Display issues or flickering  
-   - Suggested Solution: Adjust brightness settings and disable adaptive brightness.  
-3. Battery doesn’t last all day  
-   - Suggested Solution: Close unused apps and reduce screen timeout.  
-
----
-
-Product Name: Infinity Ultra 5G  
-Category: Phone  
-Issue ID: PH004  
-Common Problems:  
-1. Display unresponsive in certain areas  
-   - Suggested Solution: Restart the device and recalibrate the touch settings.  
-2. Poor battery performance after update  
-   - Suggested Solution: Check for additional updates or roll back if possible.  
-3. Network issues on 5G  
-   - Suggested Solution: Toggle airplane mode on and off or reset network settings.  
-
---- 
-
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for urgent issues.
+Submit non-urgent tickets at helpdesk.company.internal (target response time: 4 business hours; resolution target: 1 business day for standard issues).
+For security incidents (suspected malware, data breach, lost device): call ext. 5500 immediately and also email security@company.com.

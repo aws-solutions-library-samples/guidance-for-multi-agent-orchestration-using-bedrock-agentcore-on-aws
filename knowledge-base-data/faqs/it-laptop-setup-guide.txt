@@ -1,0 +1,158 @@
+IT Guide: New Laptop Setup and First-Time Configuration
+Document ID: IT-TG-005
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide walks through the complete setup process for a new or replacement company laptop, from first power-on to being fully productive. Follow all steps in order. Setup typically takes 60–90 minutes including Windows Update time.
+
+---
+
+1. WHAT YOU WILL RECEIVE
+
+New laptops are shipped or collected from IT with:
+- Laptop and power adapter
+- Security cable lock (optional)
+- Quick Start card with your initial temporary username and password
+- Instructions for collecting your MFA code from IT on Day 1
+
+Company-standard hardware:
+- Windows 11 Pro (fully encrypted with BitLocker)
+- Microsoft 365 Apps (Outlook, Teams, Word, Excel, PowerPoint, OneDrive)
+- Cisco AnyConnect VPN client
+- Microsoft Defender for Endpoint (security and antivirus)
+- Company Software Center (for self-service app installations)
+- Cisco Jabber or Teams (softphone, if applicable to your role)
+
+---
+
+2. INITIAL SETUP STEPS
+
+Step 1 — Power on and connect to the internet
+Power on the laptop. On the network selection screen, connect to:
+- In the office: select "Corp-Secure" Wi-Fi (certificate-based, auto-authenticates on domain-joined devices)
+- At home: select your home Wi-Fi network and enter the password
+
+Note: The initial setup must be completed on a network with internet access.
+
+Step 2 — Windows first-run setup
+If you see the Windows Out-of-Box Experience (OOBE) setup wizard (language, region, keyboard), select your preferences. On the "Set up for an organisation" screen, choose "Set up for work or school" and enter your corporate email. The device will automatically join Microsoft Entra ID (Azure AD).
+
+If the laptop was pre-configured by IT (most common for existing employees getting a replacement), Windows will already be configured and you will proceed directly to the login screen.
+
+Step 3 — First login
+Enter the temporary username and password from the Quick Start card. You will be immediately prompted to:
+1. Change your password (choose a password meeting the requirements in IT-TG-002)
+2. Set up MFA (complete the Microsoft Authenticator setup — see IT-TG-003)
+3. Set up Windows Hello (fingerprint or facial recognition) — strongly recommended for convenience and security
+
+Step 4 — Run Windows Update
+Open Settings > Windows Update > Check for updates. Install all available updates. This may require one or more restarts. Do not skip this step — updates may include critical security patches and driver updates that affect performance and compatibility.
+
+Expected time: 15–30 minutes depending on the number of pending updates.
+
+Step 5 — Verify encryption
+BitLocker encryption should be pre-enabled. Verify: search "Manage BitLocker" in the Start menu. C: drive should show "BitLocker on." If it shows "BitLocker off," contact IT immediately at ext. 5500 — do not store sensitive data until encryption is confirmed active.
+
+---
+
+3. SETTING UP MICROSOFT 365 APPLICATIONS
+
+Outlook:
+1. Open Outlook from the Start menu
+2. Your corporate email will be auto-discovered and configured (allow 2–5 minutes for initial sync)
+3. If prompted for a password, enter your corporate password and approve MFA
+
+Teams:
+1. Open Microsoft Teams from the Start menu or taskbar
+2. Teams should sign in automatically using your Windows credentials (single sign-on)
+3. If prompted, enter your corporate email and approve MFA
+4. Customise notifications: click your profile picture > Settings > Notifications
+
+OneDrive:
+1. OneDrive should start automatically in the system tray (cloud icon)
+2. Sign in with your corporate account if prompted
+3. OneDrive syncs your personal work files (Documents, Desktop, Pictures) to the cloud — this means your files are safe if the laptop is lost or replaced
+4. Folder backup settings: right-click OneDrive tray icon > Settings > Sync and backup > Manage backup — ensure Desktop, Documents, and Pictures are selected
+
+---
+
+4. INSTALLING ADDITIONAL SOFTWARE
+
+Common applications are available in Software Center (company-managed, no admin rights required):
+
+1. Open Software Center (search in Start menu)
+2. Browse the Applications tab
+3. Click any application > Install
+4. Application installs silently in the background; notification when complete
+
+Commonly requested applications:
+- Slack (if your team uses it alongside Teams)
+- Zoom (for external calls with clients or partners who require it)
+- Adobe Acrobat Reader
+- 7-Zip (file archiving)
+- Notepad++ (text editor for developers)
+- Python / Node.js / VS Code (for technical roles — search in Software Center)
+
+If you need software not in Software Center, submit a request at helpdesk.company.internal > "New Software Request" (see IT-FAQ-001, Section 5).
+
+---
+
+5. CONNECTING TO NETWORK DRIVES
+
+Domain-joined laptops on the office network auto-map standard department network drives at login. If drives do not appear:
+
+1. Ensure you are connected to Corp-Secure Wi-Fi or via VPN
+2. Open File Explorer > right-click "This PC" > "Map network drive"
+3. Enter the path from the IT Network Drive directory at helpdesk.company.internal > "Network Drives"
+4. Check "Reconnect at sign-in"
+
+For access to drives you are not currently authorised for, submit an access request at helpdesk.company.internal (see IT-FAQ-001, Section 7).
+
+---
+
+6. SETTING UP PRINTING
+
+In-office printers are deployed automatically to domain-joined devices. To check:
+1. Settings > Bluetooth & devices > Printers & scanners
+2. You should see floor/building printers listed (e.g., "Floor2-HP-Color-LaserJet")
+3. If no printers appear: connect to Corp-Secure, open a Command Prompt and run: gpupdate /force — this refreshes group policy and triggers printer deployment
+
+If a specific printer is missing, add it manually using its UNC path (available at helpdesk.company.internal > "Printer Directory").
+
+---
+
+7. CONFIGURING SECURITY SETTINGS
+
+These settings are pre-configured on company laptops but verify each is active:
+
+Windows Hello / PIN: Settings > Accounts > Sign-in options — ensure at least one Windows Hello method (fingerprint, face, or PIN) is configured.
+
+Screen lock: Settings > Personalisation > Lock screen > Screen saver settings — ensure screen turns off after 5 minutes and requires password on wake.
+
+Firewall: Windows Security > Firewall & network protection — all profiles (Domain, Private, Public) should show "On."
+
+Defender: Windows Security > Virus & threat protection — "Protection is on" with all real-time protection toggles enabled.
+
+---
+
+8. TRANSFER DATA FROM OLD LAPTOP
+
+If you are replacing an existing laptop, your files in OneDrive will be automatically available on the new device once you sign in (cloud sync). For local files not in OneDrive:
+
+Option A (self-service): Before returning the old laptop, copy files to OneDrive or a USB drive.
+Option B (IT-assisted migration): Contact IT at ext. 5500 to arrange a side-by-side migration session. IT will connect both laptops and copy data directly. Must be scheduled within 5 business days of receiving the new laptop.
+
+---
+
+9. RETURNING THE OLD LAPTOP
+
+Old laptops must be returned to IT within 5 business days of receiving a replacement. Return in person to the IT Helpdesk desk, Ground Floor Building A, or contact IT to arrange pickup for remote employees. Data on returned devices is securely wiped before redeployment or disposal.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for setup assistance.
+IT provides in-person and remote setup support — book a slot at helpdesk.company.internal > "Book IT Support Appointment."

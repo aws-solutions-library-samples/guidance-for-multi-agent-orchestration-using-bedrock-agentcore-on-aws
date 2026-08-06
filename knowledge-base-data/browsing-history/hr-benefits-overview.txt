@@ -1,0 +1,151 @@
+Policy Title: Employee Benefits Overview
+Policy ID: HR-POL-007
+Effective Date: 2024-01-01
+Last Reviewed: 2024-10-15
+Audience: All Employees
+Department: Human Resources
+Country: United States
+
+---
+
+1. OVERVIEW
+
+The company offers a comprehensive benefits package designed to support employees' physical health, mental wellbeing, financial security, and work-life balance. This document provides an overview of all available benefits. Full plan details are available in the HR portal under "Benefits."
+
+---
+
+2. HEALTH INSURANCE
+
+The company offers three health insurance plan tiers through BlueCross BlueShield:
+
+Plan A – High Deductible Health Plan (HDHP):
+- Monthly premium (employee only): $85 | Employee + spouse: $215 | Family: $320
+- Annual deductible: $1,500 individual / $3,000 family
+- Out-of-pocket maximum: $5,000 individual / $10,000 family
+- Eligible for Health Savings Account (HSA) – company contributes $500/year to HSA
+
+Plan B – Preferred Provider Organisation (PPO):
+- Monthly premium (employee only): $145 | Employee + spouse: $355 | Family: $510
+- Annual deductible: $500 individual / $1,000 family
+- Co-pay: $25 primary care / $50 specialist
+- Out-of-pocket maximum: $3,000 individual / $6,000 family
+
+Plan C – HMO:
+- Monthly premium (employee only): $110 | Employee + spouse: $280 | Family: $420
+- Annual deductible: $0
+- Co-pay: $20 primary care / $40 specialist
+- Requires primary care physician (PCP) referrals for specialists
+
+Enrolment: New employees must enrol within 30 days of their start date. Open enrolment is held each November for January 1 coverage. Changes outside enrolment windows require a qualifying life event (marriage, birth, divorce, loss of other coverage).
+
+---
+
+3. DENTAL AND VISION
+
+Dental (MetLife):
+- Monthly premium: $18 employee only | $42 employee + family
+- Annual maximum benefit: $2,000 per person
+- Coverage: 100% preventive (cleanings, exams) | 80% basic (fillings) | 50% major (crowns, root canals)
+- Orthodontia: 50% up to a $1,500 lifetime maximum
+
+Vision (VSP):
+- Monthly premium: $8 employee only | $20 employee + family
+- Annual exam: $10 co-pay
+- Frames/lenses: $150 allowance per year
+- Contact lens allowance: $150 per year (in lieu of frames/lenses)
+
+---
+
+4. RETIREMENT — 401(K) PLAN
+
+The company offers a 401(k) plan administered by Fidelity:
+
+- Employee contributions: Up to IRS annual limit ($23,000 in 2024; $30,500 if age 50+)
+- Company match: 100% of the first 4% of salary contributed; 50% of the next 2%
+- Vesting: Company match vests on a 3-year graded schedule (33% / 67% / 100%)
+- Investment options: 25 fund options including index funds, target-date funds, and ESG options
+- Roth 401(k) option available
+
+Employees are automatically enrolled at 3% contribution on their start date. Contribution rate can be changed at any time via the Fidelity portal.
+
+---
+
+5. LIFE AND DISABILITY INSURANCE
+
+Basic Life Insurance (company paid):
+- 2x annual base salary, up to $500,000
+- Accidental Death and Dismemberment (AD&D) coverage included
+
+Supplemental Life Insurance (employee paid):
+- Up to 5x annual salary (subject to evidence of insurability for amounts over 3x)
+- Spouse coverage: up to $100,000 | Child coverage: $10,000
+
+Short-Term Disability (STD):
+- Covers 60% of base salary after a 7-day waiting period
+- Maximum benefit: $2,500/week for up to 13 weeks
+
+Long-Term Disability (LTD):
+- Kicks in after STD period ends (week 14)
+- Covers 60% of base salary up to $10,000/month
+- Benefits continue until age 65 if disability persists
+
+---
+
+6. FLEXIBLE SPENDING ACCOUNTS (FSA)
+
+Healthcare FSA:
+- Contribute up to $3,050/year pre-tax
+- Eligible expenses: medical, dental, vision copays, prescriptions, certain OTC items
+- Use-it-or-lose-it: up to $610 may roll over; remainder forfeited December 31
+
+Dependent Care FSA:
+- Contribute up to $5,000/year pre-tax ($2,500 if married filing separately)
+- Eligible expenses: daycare, after-school care, summer day camps for dependents under 13
+
+---
+
+7. EMPLOYEE ASSISTANCE PROGRAMME (EAP)
+
+All employees and household family members have free access to the Employee Assistance Programme (EAP), which provides:
+
+- Up to 8 free confidential counselling sessions per issue per year (in-person or virtual)
+- 24/7 crisis support hotline: 1-800-555-EAP1
+- Legal and financial consultation (up to 3 sessions per issue per year)
+- Work-life resources: childcare referrals, elder care, nutritional counselling
+
+EAP services are completely confidential and are not reported to the employer.
+
+---
+
+8. WELLNESS PROGRAMME
+
+The company offers a wellness stipend of $600/year to support physical and mental health:
+
+- Eligible expenses: gym memberships, fitness classes, meditation apps, ergonomic equipment
+- Reimbursement submitted via the HR portal under "Wellness Reimbursement"
+- Maximum $50/month reimbursement (receipts required)
+
+Additional wellness benefits:
+- On-site gym access at headquarters (free for all employees)
+- Quarterly wellness challenges with prizes
+- Annual biometric screening (free, voluntary)
+- Mental health days: 2 additional paid mental health days per year, separate from sick leave
+
+---
+
+9. OTHER BENEFITS
+
+- Commuter Benefits: Pre-tax transit and parking up to $315/month
+- Tuition Reimbursement: Up to $5,250/year for approved courses (see HR-POL-012)
+- Employee Stock Purchase Plan (ESPP): Purchase company stock at a 15% discount (quarterly offering periods)
+- Paid Volunteer Time: 2 days per year for approved volunteer activities
+- Parental Leave: See HR-POL-001 for full details
+- Bereavement Leave: See HR-POL-001 for full details
+
+---
+
+10. HOW TO ENROL OR MAKE CHANGES
+
+Log in to the HR portal > Benefits > Manage Benefits. During open enrolment or within 30 days of a qualifying life event, all benefit elections can be updated.
+
+For assistance, contact the Benefits Team at benefits@company.com or extension 4410. A benefits counsellor is available for 1:1 consultations by appointment.

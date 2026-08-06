@@ -1,0 +1,53 @@
+{
+  "metadataAttributes": {
+    "policy_category": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "Finance"
+      },
+      "includeForEmbedding": true
+    },
+    "policy_type": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "Policy"
+      },
+      "includeForEmbedding": true
+    },
+    "effective_date": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "2024-01-01"
+      },
+      "includeForEmbedding": false
+    },
+    "audience": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "All Employees"
+      },
+      "includeForEmbedding": true
+    },
+    "department": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "Finance"
+      },
+      "includeForEmbedding": false
+    },
+    "country": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "United States"
+      },
+      "includeForEmbedding": true
+    },
+    "last_reviewed": {
+      "value": {
+        "type": "STRING",
+        "stringValue": "2024-10-01"
+      },
+      "includeForEmbedding": false
+    }
+  }
+}

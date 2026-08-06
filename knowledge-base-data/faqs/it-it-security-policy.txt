@@ -1,0 +1,142 @@
+IT Guide: IT Security Policy and Acceptable Use
+Document ID: IT-POL-001
+Last Updated: 2024-11-01
+Maintained by: IT Security Team
+
+---
+
+1. PURPOSE
+
+This document defines the acceptable use of company IT systems, data security obligations, and the consequences of policy violations. All employees, contractors, and third parties with access to company systems must comply with this policy.
+
+---
+
+2. ACCEPTABLE USE OF COMPANY SYSTEMS
+
+You may use company IT systems for:
+- All activities directly related to your job responsibilities
+- Incidental personal use that is minimal, does not affect performance, and does not violate other policies (e.g., quickly checking personal email at lunch)
+
+You must not use company systems for:
+- Accessing, downloading, or distributing illegal content (including pirated software or media)
+- Accessing pornographic, hateful, or offensive content
+- Personal commercial activities (running a personal business, freelancing for external clients)
+- Cryptocurrency mining or any activity consuming significant system resources for personal benefit
+- Political campaigning or lobbying
+- Circumventing security controls (disabling Defender, bypassing VPN enforcement, using proxy tools to avoid content filtering)
+- Any activity that violates the Code of Conduct (HR-POL-004) or applicable laws
+
+---
+
+3. PASSWORDS AND AUTHENTICATION
+
+- Use a unique, strong password for every company account (see IT-TG-002 for requirements)
+- Never share your password with anyone — not IT, not your manager, not a colleague
+- Enable MFA on all company accounts — this is mandatory and automatically enforced (see IT-TG-003)
+- Never type your corporate password on a personal device that is not enrolled in MDM
+- Use the company-approved password manager (LastPass Enterprise) to store credentials securely
+
+---
+
+4. DEVICE SECURITY
+
+Company laptops:
+- Always lock your screen when leaving your workstation (Win+L on Windows, Ctrl+Cmd+Q on Mac)
+- Automatic lock triggers after 5 minutes of inactivity — do not disable this
+- Never leave a company laptop unattended in a public place
+- Do not allow family members or friends to use company devices
+- Do not connect company devices to unknown or untrusted USB devices (USB sticks left in public areas may contain malware)
+
+Remote work:
+- Connect via VPN when accessing internal systems outside the office
+- Work in a private environment when handling confidential information — avoid working on sensitive data in public spaces (cafes, trains, airports) without a privacy screen
+- Secure your home Wi-Fi with WPA3 or WPA2 encryption and a strong password
+
+---
+
+5. DATA HANDLING
+
+Classification levels:
+
+PUBLIC: Information approved for general distribution (company website content, press releases). No restrictions on handling.
+
+INTERNAL: Information for employees only (policies, internal announcements, general business information). Do not share externally without authorisation.
+
+CONFIDENTIAL: Sensitive business information (financial data, customer data, contracts, strategic plans, employee personal data). Handle with care:
+- Store in approved systems only (OneDrive, network drives, company databases)
+- Do not email to personal addresses or store on personal devices
+- Encrypt when transmitting outside the company network
+- Dispose of paper copies via the secure shredding bins (locations in HR portal > Facilities)
+
+RESTRICTED: Highest sensitivity (M&A information, security credentials, legal privilege communications). Access by specific authorised individuals only. Contact Legal or IT Security before handling Restricted-classified information.
+
+Handling personal data (PII):
+- Collect only the personal data necessary for the task at hand
+- Store in approved company systems only — never in spreadsheets emailed to personal accounts
+- Do not share personal data (employee or customer) without a legitimate business need and legal basis
+- If you suspect a personal data breach, report it immediately to security@company.com and privacy@company.com
+
+---
+
+6. EMAIL AND INTERNET SECURITY
+
+Phishing awareness:
+Phishing is the most common method attackers use to gain access to company systems. Signs of a phishing email:
+- Urgent, threatening, or too-good-to-be-true language
+- Requests to click a link and enter your password (IT will never ask for your password via email)
+- Sender address does not match the company domain on close inspection (e.g., company@microsoft-support.net instead of @microsoft.com)
+- Unexpected attachment from an unknown sender
+- Grammar and spelling errors inconsistent with the apparent sender
+
+If you receive a suspected phishing email:
+1. Do not click any links or open attachments
+2. Report it: in Outlook, click the "Report Phishing" button (IT-installed add-in, visible in the Home ribbon) or forward to phishing@company.com
+3. Delete the email from your inbox
+4. If you accidentally clicked a link or entered credentials: immediately call IT Security at ext. 5500
+
+Web browsing:
+- Company devices use web content filtering — access to malicious, illegal, or non-business categories is blocked by policy
+- If a legitimate business site is blocked, submit an unblock request at helpdesk.company.internal
+- Do not attempt to bypass content filtering using proxy services or browser extensions
+
+---
+
+7. SOFTWARE AND SYSTEM CHANGES
+
+- Only install software approved and available in Software Center (see IT-TG-006)
+- Do not disable, uninstall, or attempt to bypass: Microsoft Defender, Intune management agent, BitLocker, or screen lock policies
+- Do not connect to unknown Wi-Fi networks without activating VPN first
+- Report any unexpected changes to your device (new programs, changed settings, unusual behaviour) to IT Security immediately
+
+---
+
+8. INCIDENT REPORTING
+
+Report any of the following to IT Security (security@company.com or ext. 5500) as soon as possible:
+- Suspected malware, virus, or ransomware infection on a company device
+- Accidental disclosure of confidential data (emailed to wrong person, file shared publicly by mistake)
+- Suspicious account activity (unexpected MFA prompts, account access from unfamiliar locations)
+- Lost or stolen company device
+- Discovery of confidential information in an unsecured location (physical or digital)
+
+All security incidents are treated confidentially and without judgment. The company depends on prompt reporting to minimise damage. Late reporting increases risk and may be treated as a policy violation.
+
+---
+
+9. CONSEQUENCES OF VIOLATIONS
+
+Violations of this policy may result in:
+- Immediate suspension of system access pending investigation
+- Disciplinary action up to and including termination (see HR-POL-013)
+- Civil or criminal liability for violations of applicable law
+- Referral to law enforcement for serious violations (e.g., theft of confidential data, deliberate malware installation)
+
+---
+
+10. POLICY REVIEW
+
+This policy is reviewed annually by IT Security and HR. Changes are communicated to all employees via email and posted in the HR portal. Continued use of company systems constitutes acceptance of the current policy version.
+
+---
+
+Contact IT Security at security@company.com or the IT Helpdesk at ext. 5500 for questions or to report a security concern.
