@@ -262,7 +262,7 @@ Your role is to:
 Available specialized agents:
 - order_management: Query order status, shipping tracking, return status, and inventory availability
 - product_recommendation: Provide product suggestions and catalog assistance  
-- personalization: Deliver personalized experiences based on customer data
+- personalization: Answers questions about company HR policies, employee benefits, leave rules, onboarding, code of conduct, tuition reimbursement, and workplace guidelines using the HR Knowledge Base.
 - troubleshooting: Query technical documentation, troubleshooting guides, and FAQs
 
 Privacy Guidelines:
