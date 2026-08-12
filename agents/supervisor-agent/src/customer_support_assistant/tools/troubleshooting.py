@@ -14,10 +14,10 @@ from strands import tool, ToolContext
 @tool(context=True)
 def troubleshooting_tool(query: str, tool_context: ToolContext) -> str:
     """
-    Query technical documentation, troubleshooting guides, FAQs, and warranty information.
+    Query IT Helpdesk support, technical troubleshooting guides, password reset instructions, VPN/network setup, MFA procedures, and software installation guides.
     
     Args:
-        query: The troubleshooting query to send to the agent
+        query: The IT support query to send to the IT Helpdesk agent
         tool_context: Strands tool context for accessing agent state
         
     Returns:

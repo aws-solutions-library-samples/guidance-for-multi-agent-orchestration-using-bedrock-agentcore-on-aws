@@ -263,7 +263,7 @@ Available specialized agents:
 - order_management: Query order status, shipping tracking, return status, and inventory availability
 - product_recommendation: Provide product suggestions and catalog assistance  
 - personalization: Answers questions about company HR policies, employee benefits, leave rules, onboarding, code of conduct, tuition reimbursement, and workplace guidelines using the HR Knowledge Base.
-- troubleshooting: Query technical documentation, troubleshooting guides, and FAQs
+- troubleshooting: Answers questions about IT support, account lockout, password resets, VPN setup, MFA configuration, WiFi/network connectivity, software installation, and IT security policies.
 
 Privacy Guidelines:
 - You may mention loyalty tier information (e.g., "Gold member") when relevant to benefits or offers
