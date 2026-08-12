@@ -1,213 +1,274 @@
-FAQ Section
+IT Helpdesk Frequently Asked Questions (FAQ)
+Document ID: IT-FAQ-001
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
 
 ---
 
-Product Name: ZenSound Wireless Headphones  
-Category: Headphones  
-Description: Noise-canceling, Bluetooth enabled  
+SECTION 1: PASSWORD AND ACCOUNT ACCESS
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+Q: How do I reset my password?
+A: You have two options depending on your situation.
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
+Self-service reset (recommended):
+1. Go to the login page and click "Forgot Password"
+2. Enter your corporate email address
+3. Click the verification link sent to your recovery email or approve the push notification in the Microsoft Authenticator app
+4. Set a new password meeting the requirements (12+ characters, uppercase, lowercase, number, special character)
+5. Log in with your new password
 
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
-
----
-
-Product Name: VitaFit Smartwatch  
-Category: Watch  
-Description: Fitness tracking, waterproof  
-
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
-
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+IT-assisted reset (if self-service is unavailable):
+1. Call the helpdesk on ext. 5500 or email helpdesk@company.com
+2. Verify your identity (employee ID + manager name)
+3. A temporary password will be issued; you must change it on first login
 
 ---
 
-Product Name: SonicWave Bluetooth Speaker  
-Category: Speaker  
-Description: Portable, long battery life  
+Q: My account is locked. What do I do?
+A: Accounts lock automatically after 5 consecutive failed login attempts as a security measure. To unlock:
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+Self-service: Visit account.company.internal and select "Unlock Account." Verify via the Authenticator app or recovery email.
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
+IT-assisted: Call ext. 5500. Identity verification required. Average wait time during business hours: under 5 minutes.
 
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+Accounts unlock automatically after 30 minutes if no further action is taken, but the underlying credentials must be corrected.
 
 ---
 
-Product Name: SoundSphere Pro Headphones  
-Category: Headphones  
-Description: Immersive sound, over-ear, noise-canceling  
+Q: How do I set up Multi-Factor Authentication (MFA)?
+A: MFA is mandatory for all employees. Setup steps:
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+1. Download the Microsoft Authenticator app from the App Store or Google Play on your personal or company mobile device
+2. Go to mysignins.microsoft.com > "Security info" > "Add method" > "Authenticator app"
+3. Scan the QR code shown on screen with the Authenticator app
+4. Approve the test notification to confirm setup
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+Alternative MFA methods (if no smartphone available): contact the helpdesk to arrange a hardware token (FIDO2 key). Hardware tokens require manager approval.
 
 ---
 
-Product Name: TrackMaster Smartwatch  
-Category: Watch  
-Description: Heart rate monitor, GPS tracking  
+Q: I've lost my phone / can't access my MFA device. How do I log in?
+A: Contact the helpdesk immediately at ext. 5500 or helpdesk@company.com. Do not attempt to bypass MFA yourself. The helpdesk will:
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+1. Verify your identity through an alternative process
+2. Issue a temporary access code (valid 24 hours)
+3. Help you register a new MFA device
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+If your device is lost or stolen, also notify IT Security at security@company.com so the device can be remotely wiped if it is a company device.
 
 ---
 
-Product Name: ThunderBolt Speaker  
-Category: Speaker  
-Description: Compact, waterproof, bass boost  
+Q: How do I change my display name or email address?
+A: Display name changes (e.g., after a legal name change) are processed through HR, not IT. Submit a name change request via the HR portal. IT will update the Active Directory entry and Microsoft 365 account within 2 business days of receiving the HR-approved change.
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
-
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+Email aliases (e.g., preferred first name) can be requested via the helpdesk without an HR change.
 
 ---
 
-Product Name: ProMax Laptop  
-Category: Computer  
-Description: High-performance, 16GB RAM, 512GB SSD  
+SECTION 2: VPN AND REMOTE ACCESS
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+Q: How do I connect to the company VPN?
+A: The company uses Cisco AnyConnect VPN. Setup:
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
+1. Install the Cisco AnyConnect client — download from software.company.internal > "Remote Access Tools"
+2. Open AnyConnect and enter the VPN server address: vpn.company.com
+3. Enter your corporate email and password
+4. Approve the MFA push notification in the Authenticator app
+5. Click Connect
 
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
-
----
-
-Product Name: UltraBook Pro Laptop  
-Category: Computer  
-Description: Lightweight, 8GB RAM, 256GB SSD  
-
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
-
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+VPN is required whenever accessing internal systems (file shares, intranet, HR portal) from outside the office network. If connection fails, see the VPN troubleshooting guide (IT-TG-004).
 
 ---
 
-Product Name: GigaBook Gaming Laptop  
-Category: Computer  
-Description: High-end GPU, 32GB RAM, 1TB SSD  
+Q: What do I do if the VPN is slow or keeps disconnecting?
+A: Common causes and fixes:
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+- Weak Wi-Fi signal: move closer to your router or connect via ethernet
+- Split tunnelling: VPN only routes company traffic by default; if streaming or browsing is slow, this is expected and correct behaviour
+- DNS issues: disconnect and reconnect VPN; if persistent, flush your DNS cache (Windows: ipconfig /flushdns | Mac: sudo dscacheutil -flushcache)
+- Firewall blocking: some home routers block VPN ports; try connecting from a mobile hotspot to diagnose
+- Outdated client: check Software Center for AnyConnect updates
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+If none of these resolve the issue, call ext. 5500 or submit a ticket at helpdesk.company.internal with a description of the symptoms, your OS version, and AnyConnect version.
 
 ---
 
-Product Name: FlexTab Convertible Laptop  
-Category: Computer  
-Description: 2-in-1 touchscreen, 16GB RAM, 512GB SSD  
+Q: Can I use a personal device to connect to the VPN?
+A: Personal devices may connect to the VPN only if enrolled in the company's Mobile Device Management (MDM) programme. To enrol:
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+1. Submit an MDM enrolment request at helpdesk.company.internal
+2. IT will send an enrolment link to your company email
+3. Follow the prompts to install the MDM profile (this does not give IT access to your personal data — only work-related apps and compliance status are monitored)
+4. Once enrolled, install AnyConnect and connect as normal
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+Unenrolled personal devices must not be used to access company data or systems.
 
 ---
 
-Product Name: Nova 5G Smartphone  
-Category: Phone  
-Description: Latest model, 5G enabled  
+SECTION 3: EMAIL AND MICROSOFT 365
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+Q: How do I set up Outlook on a new device?
+A: Outlook is available on web, desktop (Windows/Mac), and mobile (iOS/Android).
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
+Web: Go to mail.company.com and sign in with your corporate credentials.
 
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+Desktop (new machine or re-install):
+1. Open Outlook
+2. Enter your corporate email address and click Connect
+3. Enter your password and approve the MFA prompt
+4. Outlook will autoconfigure your mailbox (Exchange AutoDiscover)
 
----
-
-Product Name: Alpha One 5G  
-Category: Phones  
-Description: AI-enhanced camera, 128GB storage  
-
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
-
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
-
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+Mobile: Download the Microsoft Outlook app, add a new account, enter your corporate email, and sign in with MFA. IT recommends using the Outlook mobile app rather than the device's native mail app for security reasons.
 
 ---
 
-Product Name: Eclipse X Smartphone  
-Category: Phones  
-Description: Edge-to-edge display, dual SIM  
+Q: My email is not syncing. What should I check?
+A: Try the following in order:
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+1. Check your internet or VPN connection (some features require VPN)
+2. Quit and reopen Outlook
+3. Check your account status: File > Account Settings > verify the account shows "Connected"
+4. Send yourself a test email from a web browser (mail.company.com) to isolate whether it's a client or server issue
+5. If using mobile: force-close the app and reopen; check that background app refresh is enabled
+6. Re-add your account: go to Account Settings > remove and re-add using your corporate email
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
+If the issue persists, submit a ticket at helpdesk.company.internal with a screenshot of the error message.
 
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+---
+
+Q: What is the email storage limit and what do I do if I'm nearly full?
+A: The standard mailbox limit is 50 GB. You'll receive warnings at 45 GB and 49 GB. Actions to free space:
+
+- Empty Deleted Items and Junk folders (right-click > "Empty Folder")
+- Archive old emails: File > Tools > Mailbox Cleanup > Archive
+- Move large attachments to OneDrive and replace with shared links
+- Request a mailbox expansion (additional 25 GB) via helpdesk.company.internal — manager approval required; available for roles with legitimate high-volume email needs
 
 ---
 
-Product Name: Infinity Ultra 5G  
-Category: Phone  
-Description: 6.7-inch display, long battery life  
+SECTION 4: MICROSOFT TEAMS
 
-- Q: What is the warranty period for this product?  
-  A: The product typically has a one-year warranty. Check your purchase receipt for details.
+Q: How do I set up Teams on a new device?
+A: Teams is included with your Microsoft 365 licence.
 
-- Q: Can I use third-party accessories with this product?  
-  A: While some third-party accessories may work, we recommend using accessories specifically designed for this product.
+Desktop: Download from software.company.internal or teams.microsoft.com. Sign in with your corporate email and approve MFA.
 
-- Q: Does this product come with a user manual?  
-  A: Yes, the product comes with a detailed user manual in the packaging.
+Mobile: Download Microsoft Teams from the App Store or Google Play. Sign in with your corporate email.
+
+Web: Go to teams.microsoft.com and sign in — no installation required.
 
 ---
+
+Q: Teams calls are cutting out or the video quality is poor. How do I fix this?
+A: Quality issues are almost always network-related. Steps to improve:
+
+1. Check your internet speed: speedtest.net (minimum 10 Mbps upload recommended for video calls)
+2. Move closer to your Wi-Fi router or use a wired ethernet connection
+3. Disable other bandwidth-heavy applications during calls (streaming, large downloads)
+4. Turn off your camera if audio-only is acceptable — this significantly reduces bandwidth usage
+5. In Teams: Settings > Devices > ensure the correct microphone and speaker/headset are selected
+6. Update Teams: click your profile picture > Check for Updates
+7. On VPN: the company uses Teams media optimisation which routes call traffic directly (not via VPN) — verify this is enabled in AnyConnect settings
+
+---
+
+SECTION 5: SOFTWARE AND LICENCES
+
+Q: How do I request a new software application?
+A: Software requests follow an approval and procurement process:
+
+1. Check the approved software catalogue at software.company.internal — many tools are pre-approved and available for self-service installation
+2. If the tool you need is not listed, submit a Software Request via helpdesk.company.internal > "New Software Request"
+3. Include: tool name, business justification, number of licences needed, cost (if known), and whether a free tier exists
+4. Manager approval is required; IT Security reviews for data and compliance risks
+5. Approved software is added to the catalogue and deployed to your device via Software Center
+
+Do not install unapproved software on company devices. Unapproved installations may be flagged by IT Security and removed.
+
+---
+
+Q: How do I install approved software from the Software Center?
+A: On Windows:
+1. Open Software Center (Start menu > search "Software Center")
+2. Browse the Applications tab
+3. Click the application you need and select Install
+4. Installation runs in the background; notification appears when complete
+5. No admin rights or IT involvement needed for catalogue applications
+
+On Mac:
+1. Open Self Service (IT-managed app available in your Applications folder)
+2. Browse and click Install on the required application
+
+---
+
+SECTION 6: HARDWARE AND DEVICES
+
+Q: How do I request new hardware (laptop, monitor, peripherals)?
+A: Hardware requests are submitted via helpdesk.company.internal > "Hardware Request." Approval workflow:
+
+- Standard laptop refresh (every 3 years): pre-approved; IT fulfils within 5 business days
+- Additional monitor: manager approval; fulfilled within 5 business days if in stock
+- Ergonomic peripherals (keyboard, mouse, stand): manager approval; see also the Wellness benefit for personal ergonomic equipment (HR-POL-007)
+- Non-standard hardware (specialised GPU, docking station, external storage): VP approval required
+- Mobile phone (company device): Director+ level or roles with documented mobility need; manager + HR approval
+
+New hardware setup is handled by IT either in person or via a remote guided session.
+
+---
+
+Q: My laptop won't turn on. What should I do?
+A: Work through these steps:
+
+1. Confirm the power cable is properly seated and the power adapter is working (try a known-working outlet or cable)
+2. Hold the power button for 10 seconds (force shutdown), release, then press once to power on
+3. If the power button light comes on but screen stays black: connect an external monitor via HDMI/USB-C to check if it's a screen issue
+4. Check for any blinking LED error codes (consult the model-specific guide at helpdesk.company.internal > "Laptop Error Codes")
+5. If the laptop will not power on at all: call ext. 5500 immediately; a replacement loaner can be issued same-day in most cases
+
+Do not attempt to open or repair the laptop yourself — this voids the warranty and violates IT policy.
+
+---
+
+SECTION 7: PRINTING AND NETWORK DRIVES
+
+Q: How do I connect to a network printer?
+A: Network printers are automatically pushed to company laptops joined to the domain. If a printer is not visible:
+
+1. Open Settings > Printers & Scanners > "Add a printer or scanner"
+2. Wait for the search to complete; select the printer by name (e.g., "Floor3-Canon-C5840")
+3. If the printer does not appear, add it manually: select "The printer I want isn't listed" > "Select a shared printer by name" and enter the UNC path (e.g., \\print-server\Floor3-Canon-C5840) — available at helpdesk.company.internal > "Printer Directory"
+4. For Mac: System Settings > Printers & Scanners > "+" > select the printer or add by IP address
+
+For home office printing, the company does not provide home printers. Employees may submit print jobs to the office via Printix (printix.company.com) for next-visit collection.
+
+---
+
+Q: How do I map a network drive?
+A: On Windows:
+1. Open File Explorer
+2. Click "This PC" > "Map Network Drive" from the top ribbon
+3. Select a drive letter and enter the folder path (e.g., \\fileserver\shared\departments\finance)
+4. Check "Reconnect at sign-in" and "Connect using different credentials" if needed
+5. Click Finish and enter your corporate credentials
+
+The full list of available network share paths is at helpdesk.company.internal > "Network Drives." Department shares are only accessible to authorised users; request access via helpdesk.company.internal if you receive an "Access Denied" error.
+
+On Mac:
+1. Finder > Go > Connect to Server
+2. Enter: smb://fileserver/shared/departments/finance
+3. Authenticate with your corporate credentials
+
+---
+
+Q: How do I request access to a shared network folder I don't currently have?
+A: Submit an Access Request at helpdesk.company.internal:
+1. Select "Access Request" > "Network Drive / Shared Folder"
+2. Enter the full path of the folder and the access level needed (read-only or read/write)
+3. Provide a brief business justification
+4. Your manager and the data owner (typically the department head) must approve
+5. Access is granted within 2 business days of both approvals
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for urgent issues.
+Submit non-urgent tickets at helpdesk.company.internal (average response time: 4 business hours).

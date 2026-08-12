@@ -1,0 +1,133 @@
+Policy Title: Tuition Reimbursement and Learning Development Policy
+Policy ID: HR-POL-012
+Effective Date: 2024-01-01
+Last Reviewed: 2024-09-15
+Audience: All Full-Time Employees
+Department: Human Resources
+Country: United States
+
+---
+
+1. PURPOSE
+
+The company invests in employee growth and career development through tuition reimbursement, professional certification support, and access to internal and external learning resources. This policy describes the eligibility criteria, approval process, reimbursement limits, and obligations.
+
+---
+
+2. TUITION REIMBURSEMENT
+
+Eligible employees may receive reimbursement for tuition and course-related fees for approved degree programmes, professional certificates, and job-relevant courses.
+
+Annual Reimbursement Limit:
+- Up to $5,250 per calendar year per employee (aligns with IRS tax-free education assistance limit)
+- Amounts above $5,250 are subject to income tax withholding
+
+Eligible Expenses:
+- Tuition and enrolment fees
+- Required textbooks and course materials
+- Examination fees (first attempt only)
+
+Ineligible Expenses:
+- Transportation, accommodation, or meals related to study
+- Application fees
+- Retake examination fees
+- Courses not relevant to current or foreseeable future role
+
+---
+
+3. ELIGIBILITY
+
+To be eligible for tuition reimbursement, employees must:
+
+- Be a regular full-time employee with at least 6 months of continuous service
+- Maintain a performance rating of 3 (Meets Expectations) or above
+- Obtain pre-approval before enrolment (retroactive reimbursement is not permitted)
+- Be employed by the company at the time of reimbursement payment
+
+Employees on a Performance Improvement Plan (PIP) are not eligible until the PIP is satisfactorily resolved.
+
+---
+
+4. APPROVAL PROCESS
+
+Step 1: Pre-approval application
+- Submit a Tuition Reimbursement Request via the HR portal at least 4 weeks before the course start date
+- Include: course name, institution, dates, total cost, relevance to current or future role
+
+Step 2: Manager review
+- Manager reviews the request and approves or declines within 5 business days
+- Manager confirms relevance of the course to the employee's role and development plan
+
+Step 3: HR approval
+- HR confirms budget availability and eligibility
+- Employee receives a formal approval letter confirming the reimbursement commitment
+
+---
+
+5. REIMBURSEMENT PROCESS
+
+After course completion, employees submit for reimbursement:
+
+1. Log in to the HR portal > Learning and Development > Tuition Reimbursement Claim
+2. Upload: official grade transcript (minimum grade B or 70% required), proof of payment (receipts), and course completion certificate
+3. Submit within 60 days of course end date
+4. Reimbursement processed in the next payroll cycle after submission and approval
+
+Minimum Grade Requirement:
+- Grade B (or equivalent 3.0 GPA / 70%) or above required for reimbursement
+- Pass/Fail courses: "Pass" required
+- Below minimum grade: no reimbursement; employee may reapply for reimbursement if they retake and pass at their own cost
+
+---
+
+6. REPAYMENT OBLIGATION (CLAWBACK)
+
+If an employee voluntarily leaves the company or is terminated for gross misconduct within 12 months of receiving reimbursement, they must repay the reimbursement on a pro-rated basis:
+
+| Time since reimbursement payment | Repayment required |
+|---|---|
+| 0–3 months | 100% |
+| 4–6 months | 75% |
+| 7–9 months | 50% |
+| 10–12 months | 25% |
+| 12+ months | 0% |
+
+Repayment will be deducted from the final paycheck where permitted by law, or invoiced separately.
+
+---
+
+7. PROFESSIONAL CERTIFICATIONS
+
+In addition to tuition reimbursement, the company supports employees obtaining job-relevant professional certifications:
+
+- Exam fees reimbursed at 100% (one attempt per exam per year)
+- Study materials reimbursed up to $300 per certification per year
+- Paid study leave: up to 2 days of paid leave per certification exam (one-time, requires manager approval)
+
+Certifications must be relevant to the employee's current role or an approved development path. Popular supported certifications include: AWS, Google Cloud, Azure, PMP, CPA, CFA, Scrum Master, Six Sigma, and others. Consult HR to confirm eligibility for any certification not listed here.
+
+---
+
+8. INTERNAL LEARNING RESOURCES
+
+In addition to external education support, all employees have access to:
+
+- LinkedIn Learning: full licence, accessible via the HR portal (SSO login)
+- Internal LMS (learning.company.internal): mandatory training, role-specific paths, leadership programmes
+- Lunch-and-learn sessions: scheduled monthly, calendar posted in the HR portal
+- Mentoring programme: formal pairing with a senior colleague for 6-month engagements (apply via HR portal)
+- Internal mobility programme: employees may apply for internal transfers or temporary assignments to build breadth
+
+---
+
+9. MANAGER RESPONSIBILITIES
+
+Managers should:
+- Discuss learning goals with direct reports during annual goal setting and review conversations
+- Support and encourage use of the $5,250 annual tuition benefit
+- Approve reasonable requests for study time or schedule flexibility during exam periods
+- Recognise and celebrate completion of certifications and degrees
+
+---
+
+Contact HR at hr@company.com or extension 4400 for questions about tuition reimbursement or the learning and development programme.

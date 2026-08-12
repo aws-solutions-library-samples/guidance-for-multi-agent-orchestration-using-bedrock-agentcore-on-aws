@@ -14,13 +14,13 @@ from strands import tool, ToolContext
 @tool(context=True)
 def personalization_agent_tool(query: str, tool_context: ToolContext) -> str:
     """
-    Get customer preferences, browsing history, and behavioral insights to inform personalized experiences.
+    Query the HR Agent for company policies, employee benefits, leave guidelines, onboarding procedures, compensation, code of conduct, and workplace rules.
     
     Args:
-        query: The personalization query to send to the agent
+        query: The HR policy or employee question to send to the HR Agent
         
     Returns:
-        Response from the personalization agent or structured error message
+        Response from the HR agent or structured error message
     """
     try:
         # Get customer_id and session_id from agent state

@@ -1,0 +1,137 @@
+IT Guide: Remote Desktop Access
+Document ID: IT-TG-009
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+Remote Desktop Protocol (RDP) allows you to connect to your office workstation or a shared server from any location, accessing all applications and files as if you were sitting at the machine. This guide covers how to set up RDP, connect, and resolve common issues.
+
+---
+
+1. PREREQUISITES
+
+Before using Remote Desktop, ensure:
+
+1. VPN is connected: All RDP to internal machines requires the VPN to be active first (see IT-TG-004). Exception: connections via Citrix gateway (citrix.company.com) do not require VPN.
+
+2. Remote Desktop is enabled on the target machine: RDP must be enabled by IT on the machine you want to connect to. This is not enabled by default — you must request it in advance.
+
+3. Your account is authorised: IT must add your user account to the "Remote Desktop Users" group on the target machine.
+
+4. The target machine is powered on: RDP requires the target machine to be running. Sleeping or powered-off machines cannot accept RDP connections (unless Wake-on-LAN is configured — see Section 6).
+
+---
+
+2. REQUESTING REMOTE DESKTOP ACCESS
+
+If you have never used RDP to a specific machine, submit a Remote Desktop Access Request:
+
+1. Go to helpdesk.company.internal > "Access Requests" > "Remote Desktop Access"
+2. Provide: the machine name or IP address you want to connect to, the business reason
+3. Manager approval required
+4. IT configures RDP and notifies you when ready — typically within 2 business days
+
+Machine naming convention: COMP-[BUILDING][FLOOR][DESKNUMBER] (e.g., COMP-A0312 = Building A, Floor 3, Desk 12). If you don't know your machine name, open a Command Prompt on your office machine and run: hostname. Or ask your office manager.
+
+---
+
+3. CONNECTING VIA REMOTE DESKTOP (WINDOWS)
+
+Method A — Remote Desktop Connection app:
+
+1. Connect to VPN (see IT-TG-004)
+2. Press Win+R > type: mstsc > Enter (opens Remote Desktop Connection)
+3. In the "Computer" field, enter your machine name (e.g., COMP-A0312) or IP address
+4. Click "Show Options" > "Local Resources" tab: check "Clipboard" (to copy/paste between sessions) and "Local drives" only if needed for file transfer
+5. Click Connect
+6. Enter credentials: Username = COMPANY\firstname.lastname | Password = your current corporate password
+7. If you see a certificate warning, click "Yes" only if the certificate matches the machine name you entered — contact IT if unsure
+
+Method B — Shortcut via Run:
+Win+R > type: mstsc /v:COMP-A0312 > Enter (replace with your machine name). Bypasses the connection dialog.
+
+---
+
+4. CONNECTING VIA REMOTE DESKTOP (MAC)
+
+1. Download "Microsoft Remote Desktop" from the Mac App Store (free, published by Microsoft)
+2. Connect to VPN
+3. Open Microsoft Remote Desktop > click "+" > "Add PC"
+4. Enter the PC name (e.g., COMP-A0312)
+5. Under "User account," click "Add User Account" > enter:
+   - Username: COMPANY\firstname.lastname
+   - Password: your corporate password
+6. Click Add, then double-click the connection to connect
+7. Accept the certificate warning if prompted (click Continue)
+
+---
+
+5. COMMON RDP ERRORS AND FIXES
+
+"The computer can't connect to the remote computer":
+- VPN may not be connected — check AnyConnect status
+- The machine name may be incorrect — verify spelling and format (COMP-A0312 not COMP_A0312)
+- The target machine may be powered off — see Section 6 for Wake-on-LAN
+- IT may not have enabled RDP yet — check your helpdesk ticket status
+
+"Your credentials did not work":
+- Always use the format COMPANY\firstname.lastname for the username (not just firstname.lastname)
+- If your password changed recently, Windows Credential Manager may be sending your old password — open Credential Manager (search in Start), remove any saved entry for that machine, and reconnect
+- If you recently set up MFA, credentials for RDP should still be username + password only (RDP uses network-level authentication, not MFA push — contact IT if you are prompted for MFA on RDP)
+
+"Remote Desktop can't connect because the remote desktop services is not running":
+- The Remote Desktop service on the target machine may have stopped — call IT at ext. 5500 with the machine name; IT can restart services remotely
+
+"The remote session was disconnected because there are no Remote Desktop client access licences available":
+- This applies to server connections, not office workstations — contact IT to resolve licence allocation
+
+Screen is black after connecting:
+- Press Ctrl+Alt+End (equivalent to Ctrl+Alt+Delete within RDP) > Lock > sign back in
+- Or disconnect and reconnect — the session may have been left locked by a previous connection
+
+---
+
+6. WAKING A POWERED-OFF OFFICE MACHINE (WAKE-ON-LAN)
+
+If your office machine is powered off, you cannot connect via RDP. Options:
+
+Option A — Ask a colleague in the office to physically power it on.
+
+Option B — Call IT Helpdesk at ext. 5500 and request a Wake-on-LAN (WoL) signal. IT can remotely send a magic packet to wake the machine, provided:
+- WoL is enabled in the machine's BIOS (pre-configured on company devices)
+- The machine is still connected to the office network via ethernet (not just Wi-Fi)
+
+WoL requests are handled within 15 minutes during business hours. Have the machine name ready.
+
+Option C — Enable auto-power-on: Settings > System > Power > Sleep settings — set "When plugged in, put the PC to sleep after: Never." This prevents the machine from sleeping during business hours. Discuss with IT first if you need this configured.
+
+---
+
+7. BEST PRACTICES FOR RDP
+
+- Always lock the session (not disconnect) when stepping away from the remote machine: press Win+L within the RDP window
+- Disconnect the RDP session when done to free up resources on the office machine
+- Do not leave RDP sessions open overnight — idle sessions consume machine resources and leave a security exposure
+- Do not use RDP over an untrusted network without VPN
+- Do not share your RDP credentials with colleagues — each user must have their own access
+
+---
+
+8. ALTERNATIVE: CITRIX VIRTUAL DESKTOP
+
+If RDP is unavailable or you prefer a browser-based option, Citrix provides a full virtual Windows desktop accessible without VPN:
+
+1. Go to citrix.company.com in any browser
+2. Sign in with corporate credentials + MFA
+3. Launch "Full Desktop" or a specific application
+4. Citrix sessions are isolated virtual desktops — they are not your physical office machine
+5. Files saved in Citrix are stored in your company OneDrive, accessible anywhere
+
+Citrix is particularly useful when travelling, using a personal device, or when your VPN is unavailable.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for Remote Desktop access requests and support.

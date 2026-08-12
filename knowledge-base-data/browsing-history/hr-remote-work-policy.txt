@@ -1,0 +1,133 @@
+Policy Title: Remote Work and Flexible Working Policy
+Policy ID: HR-POL-006
+Effective Date: 2024-01-01
+Last Reviewed: 2024-11-01
+Audience: All Employees, Managers
+Department: Human Resources
+Country: United States
+
+---
+
+1. OVERVIEW
+
+This policy defines the company's approach to remote work and flexible working arrangements. The company supports flexible work as a means of enabling employee productivity and work-life balance while maintaining team collaboration, client service standards, and operational effectiveness.
+
+---
+
+2. WORK MODELS
+
+The company operates three recognised work models:
+
+Hybrid (default for most roles):
+- Employees work from the office a minimum of 3 days per week (Tuesday, Wednesday, Thursday are anchor days)
+- Up to 2 days per week may be worked remotely
+- Specific team anchor days may vary; managers communicate team-specific expectations
+
+Remote (approved roles only):
+- Fully remote arrangements are available for a limited set of roles where presence is not operationally required
+- Must be approved by the department VP and HR
+- Remote employees are expected to travel to the office for quarterly team meetings and any scheduled all-hands events (travel expenses covered by the company)
+
+On-site (specific roles):
+- Certain roles (facilities, lab, customer-facing operations) require full on-site attendance
+- These roles are identified in the job description
+
+---
+
+3. ELIGIBILITY FOR REMOTE WORK
+
+To be eligible for a hybrid or remote arrangement, employees must:
+
+- Have completed at least 3 months of continuous employment
+- Have a performance rating of 3 (Meets Expectations) or above at the most recent review
+- Have a suitable, secure home working environment (see Section 5)
+- Have manager approval
+
+Employees on a Performance Improvement Plan (PIP) are required to work on-site until the PIP is satisfactorily resolved.
+
+---
+
+4. REQUESTING A FLEXIBLE WORKING ARRANGEMENT
+
+Standard hybrid arrangements within the company default do not require a formal application. Employees should discuss expectations with their manager directly.
+
+For remote or non-standard flexible arrangements (e.g., compressed work week, adjusted hours):
+1. Employee submits a Flexible Work Request via the HR portal at least 10 business days in advance
+2. Manager reviews and responds within 5 business days
+3. HR reviews and approves or declines
+4. If approved, arrangement is documented in the HR portal and reviewed after 90 days
+
+Requests may be declined on business grounds (e.g., team coverage requirements, client obligations). Declined requests may be appealed to the HR Business Partner.
+
+---
+
+5. HOME WORKING ENVIRONMENT
+
+Employees working remotely are responsible for maintaining a suitable home working environment:
+
+- A dedicated, private workspace (or ability to work without interruption)
+- Reliable broadband internet (minimum 25 Mbps download / 10 Mbps upload recommended)
+- A quiet environment suitable for video calls
+- Compliance with the company's IT security and data protection policies (see IT-POL-001)
+
+The company will provide standard equipment (laptop, headset, webcam) for remote work. Additional peripherals (monitor, keyboard, docking station) may be requested via IT with manager approval, subject to budget.
+
+---
+
+6. EQUIPMENT AND EXPENSES
+
+Standard equipment is provided by IT and must be returned upon termination. Employees are responsible for the care and security of company equipment used at home.
+
+Home office expenses (broadband, desk, chair) are not reimbursed unless the employee has a formally approved fully-remote arrangement, in which case a monthly home office allowance of $75/month applies.
+
+Employees must not use personal devices for work unless enrolled in the company's Mobile Device Management (MDM) programme (see IT-POL-005).
+
+---
+
+7. WORKING HOURS AND AVAILABILITY
+
+Remote employees are expected to maintain their contracted working hours and be available via Teams or Slack during core business hours (9:00 AM – 5:00 PM local time). Employees must:
+
+- Attend all scheduled team meetings (in-person or virtual)
+- Respond to messages within 2 hours during core hours
+- Update their Teams/Slack status to reflect availability
+- Inform their manager of any unplanned unavailability during core hours
+
+Flexible scheduling outside core hours may be agreed informally with the manager where the role permits, provided it does not impact team collaboration or client deliverables.
+
+---
+
+8. DATA SECURITY WHILE REMOTE
+
+Employees working remotely must comply with the company's Information Security Policy (IT-POL-002). Key requirements:
+
+- Use only company-provided devices or approved MDM-enrolled devices
+- Always connect via the company VPN when accessing internal systems
+- Do not work on confidential information in public places (cafes, airports, co-working spaces) without using a privacy screen
+- Lock the screen when leaving the workstation unattended
+- Never print or store confidential documents in personal locations
+
+---
+
+9. MANAGER RESPONSIBILITIES
+
+Managers are responsible for:
+- Communicating team anchor day expectations clearly
+- Ensuring remote team members are included in meetings, decisions, and social activities
+- Monitoring performance and raising concerns early
+- Reviewing remote or flexible arrangements after 90 days and annually thereafter
+
+---
+
+10. CHANGES AND REVOCATION
+
+Flexible arrangements may be modified or revoked by the company with 2 weeks' notice if:
+- Business needs change materially
+- Performance concerns arise
+- The arrangement is found to be negatively impacting team collaboration or client service
+
+Employees may also request to change their arrangement at any time via the HR portal.
+
+---
+
+Contact HR at hr@company.com or extension 4400 for questions about remote or flexible working.

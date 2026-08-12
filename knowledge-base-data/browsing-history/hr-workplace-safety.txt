@@ -1,0 +1,148 @@
+Policy Title: Workplace Health and Safety Policy
+Policy ID: HR-POL-011
+Effective Date: 2024-01-01
+Last Reviewed: 2024-07-01
+Audience: All Employees, Contractors
+Department: Human Resources / Facilities
+Country: United States
+
+---
+
+1. COMMITMENT
+
+The company is committed to providing and maintaining a safe, healthy work environment for all employees, contractors, and visitors. We comply with all applicable federal, state, and local occupational health and safety regulations, including OSHA standards. Every individual shares responsibility for maintaining a safe workplace.
+
+---
+
+2. EMPLOYEE RESPONSIBILITIES
+
+All employees are required to:
+
+- Follow all safety policies, procedures, and instructions
+- Use personal protective equipment (PPE) where required
+- Report hazards, unsafe conditions, or near-miss incidents to their manager or Facilities immediately
+- Participate in safety training as required
+- Not tamper with or misuse safety equipment
+- Not perform work activities under the influence of alcohol or controlled substances
+- Keep their work area clean and free from unnecessary hazards
+
+---
+
+3. EMERGENCY PROCEDURES
+
+Fire and Evacuation:
+- Fire exits are clearly marked throughout the building. Familiarise yourself with the nearest exit to your workstation.
+- When the fire alarm sounds: stop work immediately, close (do not lock) doors, exit calmly using designated stairways (do not use elevators), and proceed to the designated assembly point.
+- Assembly point: North car park, beyond the yellow barrier line.
+- Do not re-enter the building until given the all-clear by the Fire Warden.
+- Fire Wardens are identified by orange hi-vis vests and are assigned per floor. Warden list posted by each fire exit.
+
+Medical Emergency:
+1. Call 911 immediately for any life-threatening emergency.
+2. Call the company's First Aid line: ext. 5911 (available during business hours).
+3. Do not move an injured person unless they are in immediate danger.
+4. AED (Automated External Defibrillator) locations: main reception, second floor kitchen, fourth floor server room corridor.
+5. Trained first aiders are identified on the Facilities intranet page.
+
+Active Threat:
+- Follow the Run-Hide-Fight protocol.
+- Run: Evacuate if safe to do so. Leave belongings behind.
+- Hide: If evacuation is not possible, lock or barricade yourself in a room, silence your phone, and stay out of sight.
+- Fight: As a last resort, improvise and act aggressively to stop the threat.
+- Call 911 when safe to do so.
+
+---
+
+4. INCIDENT REPORTING
+
+All workplace incidents must be reported, including:
+- Injuries (however minor)
+- Near-misses (events that could have resulted in injury)
+- Unsafe conditions or equipment
+- Exposure to hazardous substances
+
+How to Report:
+- Minor incidents: Report to your manager within 24 hours and log via the Facilities portal (facilities.company.internal > "Safety Incident Report")
+- Serious incidents or injuries requiring medical treatment: Report to your manager and Facilities immediately (ext. 4600)
+- OSHA recordable incidents: Facilities will manage OSHA 300 log updates and regulatory notifications
+
+Incident reports are investigated to identify root causes and prevent recurrence. Retaliation against employees for reporting safety incidents is prohibited.
+
+---
+
+5. ERGONOMICS
+
+The company is committed to preventing work-related musculoskeletal disorders through ergonomic workstation design:
+
+- Workstation assessments are available for all employees on request via Facilities (ext. 4600 or facilities@company.com)
+- Remote workers may also request a virtual ergonomic assessment
+- Ergonomic equipment (adjustable chair, monitor riser, keyboard tray, standing desk adaptor) is available subject to assessment and budget approval
+- Employees experiencing discomfort related to their workstation should report it early — do not wait until pain becomes chronic
+
+Key ergonomic principles:
+- Monitor at eye level, arm's length away
+- Elbows at approximately 90 degrees when typing
+- Feet flat on the floor or footrest
+- Take a short break (stand, stretch, walk) every 45–60 minutes
+
+---
+
+6. HAZARDOUS SUBSTANCES
+
+Employees who work with or near hazardous substances (chemicals, biological agents) must:
+
+- Review the Safety Data Sheet (SDS) for any substance before use
+- Use required PPE
+- Store substances in accordance with SDS instructions
+- Not dispose of hazardous waste in general rubbish — use designated waste streams
+- Report any spill or exposure immediately to Facilities and their manager
+
+SDS sheets are maintained in the Facilities portal and physically at each relevant workstation.
+
+---
+
+7. MENTAL HEALTH AND WELLBEING
+
+Workplace safety includes psychological safety. The company is committed to:
+
+- A culture where employees feel safe to speak up, make mistakes, and raise concerns
+- Zero tolerance for bullying and harassment (see HR-POL-008)
+- Access to mental health support via the Employee Assistance Programme (EAP): 1-800-555-EAP1
+- Manager training to recognise signs of stress and mental health concerns
+- Encouraging employees to take regular breaks and use their PTO entitlement
+
+Employees experiencing work-related stress should speak with their manager or HR. Requests for reasonable adjustments to workload or working arrangements will be considered.
+
+---
+
+8. CONTRACTOR AND VISITOR SAFETY
+
+All contractors and visitors must:
+
+- Sign in at reception and wear a visitor/contractor badge at all times on site
+- Receive a site safety induction before commencing work in any operational area
+- Follow all safety policies and instructions from company personnel
+- Report any safety concerns to the escorting employee or Facilities
+
+Contractors performing high-risk work (electrical, construction, working at heights) must provide evidence of relevant licences, insurance, and risk assessments before commencing work.
+
+---
+
+9. SAFETY TRAINING
+
+Required safety training by audience:
+
+| Training Module | Audience | Frequency |
+|---|---|---|
+| Workplace Health and Safety Induction | All new employees | Once (within 30 days) |
+| Fire Warden Training | Designated wardens | Annual |
+| First Aid | Designated first aiders | Every 3 years |
+| Manual Handling | Roles involving physical tasks | Annual |
+| Hazardous Substances Handling | Applicable roles | Annual |
+| Mental Health First Aid | Managers | Every 2 years |
+
+---
+
+Contact Facilities at facilities@company.com or extension 4600 for safety inquiries, incident reports, or ergonomic assessments.
+Contact HR at hr@company.com or extension 4400 for safety policy questions.
+Emergency: Call 911. Internal first aid: ext. 5911.

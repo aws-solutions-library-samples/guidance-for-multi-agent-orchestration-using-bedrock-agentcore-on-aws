@@ -1,0 +1,123 @@
+Policy Title: Code of Conduct and Ethics Policy
+Policy ID: HR-POL-004
+Effective Date: 2024-01-01
+Last Reviewed: 2024-08-01
+Audience: All Employees, Contractors, Vendors
+Department: Human Resources
+Country: United States
+
+---
+
+1. PURPOSE
+
+The Code of Conduct sets the standard for professional behaviour expected of all individuals who work for or on behalf of the company. It applies to all employees (full-time, part-time, temporary), contractors, consultants, and vendors. Compliance with this policy is a condition of employment and engagement.
+
+---
+
+2. CORE PRINCIPLES
+
+The company expects all individuals to act with:
+
+- Integrity: Be honest and transparent in all professional dealings. Do not misrepresent facts, omit material information, or engage in deceptive practices.
+- Respect: Treat every person with dignity, regardless of their role, background, or opinion. Discrimination, harassment, and bullying are not tolerated.
+- Accountability: Take ownership of your actions and their outcomes. Acknowledge mistakes and work to correct them promptly.
+- Confidentiality: Protect company, client, and colleague information. Do not share confidential information outside of authorised channels.
+- Compliance: Follow all applicable laws, regulations, and company policies at all times.
+
+---
+
+3. CONFLICTS OF INTEREST
+
+A conflict of interest arises when personal interests could improperly influence professional judgement. Examples include:
+
+- Holding a financial interest in a supplier, competitor, or client
+- Employing or supervising a family member or close personal relationship
+- Receiving gifts, entertainment, or payments from vendors or clients beyond approved thresholds (see Section 5)
+- Using company resources or information for personal benefit
+
+Employees must disclose any actual or potential conflicts of interest to their manager and HR immediately. Disclosure is made via the HR portal under "Ethics and Compliance" > "Conflict of Interest Disclosure." Undisclosed conflicts of interest may result in disciplinary action.
+
+---
+
+4. ANTI-BRIBERY AND CORRUPTION
+
+The company has a zero-tolerance policy for bribery and corruption in any form. Employees must not:
+
+- Offer, give, request, or accept bribes or kickbacks
+- Make facilitation payments to government officials or any third party
+- Use intermediaries or third parties to make payments that would violate this policy
+
+Violations of this policy may constitute criminal conduct and will be reported to law enforcement authorities as required.
+
+---
+
+5. GIFTS AND ENTERTAINMENT
+
+Employees may give or receive modest, infrequent gifts and entertainment of nominal value (under $50) where this is consistent with normal business courtesy. The following are prohibited:
+
+- Cash or cash equivalents (gift cards, vouchers) regardless of value
+- Gifts from vendors during active procurement processes
+- Any gift that could be perceived as influencing a business decision
+- Gifts to or from government officials without prior legal approval
+
+All gifts received with an estimated value over $25 must be logged in the HR portal within 5 business days. Gifts that cannot be refused without causing offence should be declared and donated to a charity of the company's choosing.
+
+---
+
+6. USE OF COMPANY RESOURCES
+
+Company resources — including equipment, software, network access, vehicles, and facilities — are provided for business use. Incidental personal use is acceptable provided it does not:
+
+- Interfere with job performance
+- Involve excessive personal use during working hours
+- Violate any other company policy
+- Create legal liability for the company
+
+Employees must not use company systems to access, store, or transmit illegal, offensive, or inappropriate content. All activity on company systems may be monitored in accordance with applicable law and the company's IT Acceptable Use Policy (IT-POL-001).
+
+---
+
+7. CONFIDENTIALITY AND INTELLECTUAL PROPERTY
+
+Employees must protect confidential information acquired through their employment. Confidential information includes but is not limited to: business strategies, financial data, customer lists, product roadmaps, personnel information, and trade secrets.
+
+Obligations:
+- Do not disclose confidential information to unauthorised persons inside or outside the company
+- Do not use confidential information for personal benefit
+- Return or destroy confidential information upon request or upon leaving the company
+- Confidentiality obligations survive termination of employment
+
+All work created by employees in the course of their employment is the intellectual property of the company. This includes code, designs, documents, inventions, and other creative work.
+
+---
+
+8. SOCIAL MEDIA AND EXTERNAL COMMUNICATIONS
+
+Employees who post content on social media or in public forums must:
+
+- Clearly state that views expressed are their own and not those of the company (unless authorised to speak on the company's behalf)
+- Not disclose confidential or proprietary company information
+- Not make disparaging, defamatory, or discriminatory statements about the company, colleagues, clients, or competitors
+- Follow the company's Media and Communications Policy (HR-POL-015) for any media inquiries
+
+---
+
+9. REPORTING VIOLATIONS (WHISTLEBLOWER PROTECTION)
+
+Employees who become aware of actual or suspected violations of this Code of Conduct are encouraged and expected to report them. Reporting options:
+
+- Direct report to manager or HR (hr@company.com)
+- Anonymous report via the Ethics Hotline: 1-800-555-ETHICS (available 24/7)
+- Online report via the Ethics Portal: ethics.company.internal
+
+The company prohibits retaliation against anyone who makes a good-faith report of a suspected violation. Retaliation is itself a serious violation of this policy and will be subject to disciplinary action.
+
+---
+
+10. CONSEQUENCES OF VIOLATIONS
+
+Violations of this Code of Conduct may result in disciplinary action up to and including immediate termination of employment. Serious violations may also be referred to law enforcement. The severity of the response will be proportional to the nature and severity of the violation, considering factors such as intent, impact, and prior conduct.
+
+---
+
+Contact HR at hr@company.com or the Ethics Hotline at 1-800-555-ETHICS for questions or to report a concern.

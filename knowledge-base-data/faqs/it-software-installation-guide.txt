@@ -1,0 +1,170 @@
+IT Guide: Software Installation, Requests, and Approved Application Catalogue
+Document ID: IT-TG-006
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide explains how to install pre-approved software, how to request new software that is not yet approved, and the company's policy on personal software on company devices.
+
+---
+
+1. SOFTWARE POLICY
+
+Company devices are managed by IT using Microsoft Intune and Software Center. Employees do not have local administrator rights on company laptops by default. This is a security control — it prevents unauthorised software installation and reduces malware risk.
+
+Rules:
+- Only approved software may be installed on company devices
+- Do not attempt to work around administrator restrictions — if you need something, request it
+- Personal software (games, personal utilities) is not permitted on company devices
+- All software installations are logged and audited by IT Security
+
+---
+
+2. INSTALLING APPROVED SOFTWARE (SELF-SERVICE)
+
+Software Center is the self-service portal for pre-approved applications. No IT involvement or admin rights required.
+
+Windows:
+1. Click Start > search "Software Center" > open it
+2. Click the "Applications" tab
+3. Browse or search for the application you need
+4. Click the application tile > click "Install"
+5. The installation runs in the background — a notification appears when complete
+6. Check the "Installation status" tab if you want to monitor progress
+
+macOS:
+1. Open "Self Service" from your Applications folder (IT-managed app, pre-installed)
+2. Browse the catalogue and click "Install" next to the application
+
+If the application does not appear in Software Center or Self Service, it has not been approved yet — proceed to Section 4 to request it.
+
+---
+
+3. APPROVED SOFTWARE CATALOGUE (COMMON APPLICATIONS)
+
+The following applications are pre-approved and available in Software Center:
+
+Productivity and Collaboration:
+- Microsoft 365 Apps (Word, Excel, PowerPoint, Outlook, OneNote) — pre-installed
+- Microsoft Teams — pre-installed
+- Slack — available in Software Center
+- Zoom — available in Software Center
+- Cisco Webex — available in Software Center
+
+Development and Technical Tools:
+- Visual Studio Code (VS Code)
+- Git for Windows / Git
+- Python 3 (latest stable)
+- Node.js LTS
+- Docker Desktop — requires manager approval note in ticket
+- Postman
+- Windows Subsystem for Linux (WSL2)
+- AWS CLI
+- Azure CLI
+
+Creative and Design:
+- Adobe Acrobat Reader
+- Figma Desktop App
+- draw.io Desktop
+
+Utilities:
+- 7-Zip
+- Notepad++
+- WinSCP (secure file transfer)
+- PuTTY (SSH client)
+- VLC Media Player
+- KeePass (local password vault — enterprise LastPass is preferred)
+
+Security:
+- Cisco AnyConnect VPN — pre-installed
+- Microsoft Defender — pre-installed, cannot be removed
+- LastPass Enterprise (company password manager, recommended)
+
+Business Applications:
+- Salesforce (CRM — requires access provisioning in addition to software)
+- ServiceNow
+- Tableau Desktop — requires licence allocation, request via helpdesk
+- Power BI Desktop
+
+Note: This list is not exhaustive. Search Software Center for any application not listed here.
+
+---
+
+4. REQUESTING NEW SOFTWARE (NOT IN CATALOGUE)
+
+If the software you need is not available in Software Center, submit a New Software Request via helpdesk.company.internal.
+
+Required information in the request:
+- Application name and version (or "latest stable")
+- Vendor / download URL
+- Business justification: why do you need this, what task does it support?
+- How many employees need this (just you, your team, or company-wide)?
+- Cost (if paid): licence cost per seat and billing model
+- Is a free tier available? Would the free tier meet your needs?
+- Data handling: does this software process, store, or transmit company data?
+
+Review process:
+1. Manager reviews and approves the business justification (2 business days)
+2. IT Security reviews for security and data compliance risks (3–5 business days)
+3. Procurement reviews cost if a paid licence is involved (2–3 business days)
+4. IT packages the application and adds it to Software Center (3–5 business days after approval)
+5. Total typical timeline: 7–14 business days for a new application to be available in Software Center
+
+Expedited requests (genuine business urgency) can be escalated to the IT Manager by your VP.
+
+---
+
+5. BROWSER EXTENSIONS AND PLUGINS
+
+Browser extensions follow the same approval process as software:
+- IT-approved extensions are deployed automatically via browser policy
+- Extensions from the Chrome Web Store or Firefox Add-ons require IT approval before installation
+- To request a browser extension: submit a Software Request via helpdesk.company.internal specifying the extension name and browser
+
+Pre-approved extensions currently deployed:
+- LastPass (password manager)
+- Grammarly for Work (grammar checking — company licence)
+- Microsoft Editor
+- Accessibility Insights
+
+Extensions that capture or transmit web content (screen recorders, AI writing assistants, web scrapers) require additional IT Security review.
+
+---
+
+6. TEMPORARY ADMIN ACCESS
+
+For specific tasks requiring administrator rights (e.g., installing a development dependency, running a system diagnostic), temporary admin access may be granted:
+
+1. Submit a Temporary Admin Access Request at helpdesk.company.internal
+2. Specify: the task requiring admin access, the expected duration (maximum 4 hours), and the software/action involved
+3. Manager approval required
+4. IT grants a temporary elevation window — your account has admin rights for the specified period
+5. Rights automatically revoke at the end of the window
+
+This process is logged and audited. Do not use temporary admin access to install unapproved software.
+
+---
+
+7. REMOVING SOFTWARE
+
+If you no longer need an application and want to free up disk space:
+
+Software Center > "Installed Software" tab > select the application > "Uninstall."
+
+Do not uninstall IT-managed software (Defender, VPN, Intune agent, Company Portal) — these will be automatically reinstalled and their removal may affect your device's compliance status.
+
+---
+
+8. LICENCE MANAGEMENT
+
+Some applications (Tableau, Adobe Creative Cloud, Salesforce, etc.) require a personal licence seat in addition to the software being installed. When you submit a Software Request for a licenced application, IT Procurement will check licence availability. If no seats are available, you may be placed on a waiting list or your manager may need to approve a budget for an additional seat.
+
+If you no longer use a licenced application, notify IT at helpdesk@company.com so the seat can be reallocated to another employee.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for software assistance.
+Submit software requests at helpdesk.company.internal > "New Software Request."

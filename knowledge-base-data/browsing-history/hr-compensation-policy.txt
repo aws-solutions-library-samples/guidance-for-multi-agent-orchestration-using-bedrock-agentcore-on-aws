@@ -1,0 +1,118 @@
+Policy Title: Compensation and Salary Policy
+Policy ID: HR-POL-005
+Effective Date: 2024-01-01
+Last Reviewed: 2024-10-01
+Audience: All Employees, Managers
+Department: Human Resources
+Country: United States
+
+---
+
+1. OVERVIEW
+
+This policy explains how the company structures compensation, including base salary, merit increases, bonuses, and the principles used to ensure pay equity. The company is committed to offering competitive, fair, and transparent compensation aligned to market rates and individual performance.
+
+---
+
+2. COMPENSATION PHILOSOPHY
+
+The company targets total compensation (base salary + bonus + benefits) at the 60th percentile of the relevant market. Compensation is benchmarked annually against industry surveys covering comparable roles, geographies, and company size. The goal is to attract and retain top talent while ensuring internal equity across roles.
+
+---
+
+3. SALARY BANDS
+
+Each role is assigned to a salary band based on job family, level, and scope. Salary bands have a minimum, midpoint, and maximum:
+
+- Minimum: Entry point for employees new to a role or level
+- Midpoint: Market median for a fully proficient employee in the role
+- Maximum: Upper bound; employees at the maximum receive no further merit increases until the band is adjusted
+
+Employees may request to view their salary band from HR at any time. Band details are not publicly posted but are available on request and are shared during offer negotiations and promotions.
+
+---
+
+4. MERIT INCREASES
+
+Merit increases are awarded annually, effective March 1, based on the year-end performance rating:
+
+| Rating | Merit Increase Range |
+|---|---|
+| 5 – Exceptional | 6–8% |
+| 4 – Exceeds Expectations | 3–5% |
+| 3 – Meets Expectations | 1–3% |
+| 2 – Partially Meets | 0% |
+| 1 – Does Not Meet | 0% |
+
+Increases are subject to budget availability approved by the Board. Employees whose base salary is at or near the band maximum may receive a one-time cash payment in lieu of a base salary increase.
+
+---
+
+5. ANNUAL BONUS
+
+Eligible employees (regular full-time and part-time employees with 6+ months of service by December 31) participate in the annual bonus plan. Bonus targets by level:
+
+| Level | Bonus Target (% of base salary) |
+|---|---|
+| Individual Contributor | 10% |
+| Senior Individual Contributor | 15% |
+| Manager / Team Lead | 20% |
+| Senior Manager / Director | 25% |
+| VP and above | 30–40% |
+
+Actual bonus payout = Target bonus × Company performance multiplier × Individual performance multiplier.
+
+Bonuses are paid in February for the prior calendar year. Employees must be actively employed on the date of payment to receive their bonus.
+
+---
+
+6. PROMOTIONS
+
+A promotion involves moving to a higher job level within a job family and is accompanied by a salary adjustment. Promotion increases typically range from 8–15% depending on the gap between the employee's current salary and the new band midpoint. Promotions are effective on the first day of the next quarter following approval.
+
+Promotion criteria:
+- Demonstrated sustained performance at or above the expected level for the current role
+- Evidence of readiness for the next level (skills, scope, impact)
+- Business need and headcount approval
+- Manager and HR Business Partner endorsement
+
+---
+
+7. OUT-OF-CYCLE ADJUSTMENTS
+
+Out-of-cycle salary adjustments outside the annual merit cycle may be approved in exceptional circumstances, such as:
+
+- Counter-offer retention situations (approved by VP and HR)
+- Significant expansion of scope or responsibilities
+- Correction of pay equity issues identified through the annual pay equity audit
+
+All out-of-cycle adjustments require VP-level approval and HR Business Partner sign-off.
+
+---
+
+8. PAY EQUITY
+
+The company conducts an annual pay equity audit to identify and address unexplained pay gaps by gender, race, and ethnicity within comparable roles and levels. Where gaps are identified that cannot be explained by legitimate factors (performance, tenure, location), corrective adjustments are made during the annual merit cycle.
+
+Employees who believe they are experiencing pay inequity may raise the concern confidentially with HR at hr@company.com.
+
+---
+
+9. PAYROLL SCHEDULE
+
+Employees are paid on a semi-monthly basis (15th and last day of each month). When a pay date falls on a weekend or public holiday, payment is made on the preceding business day.
+
+Pay slips are accessible via the HR portal under "Payroll" > "Pay Statements." Direct deposit is the standard payment method; paper checks are available on request.
+
+---
+
+10. TAX AND DEDUCTIONS
+
+Employees are responsible for ensuring their W-4 withholding elections are up to date. Changes to W-4 elections can be made at any time via the HR portal and take effect in the next available payroll cycle.
+
+Pre-tax deductions (health insurance premiums, 401(k) contributions, FSA contributions) are automatically applied based on benefits elections. Post-tax deductions (voluntary life insurance, supplemental coverage) are also reflected in the pay slip.
+
+---
+
+Contact HR at hr@company.com or extension 4400 for questions about compensation.
+Contact Payroll at payroll@company.com or extension 4450 for questions about pay slips, deductions, or direct deposit.

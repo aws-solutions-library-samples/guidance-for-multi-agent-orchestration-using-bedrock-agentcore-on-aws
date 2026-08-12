@@ -1,0 +1,117 @@
+Policy Title: Grievance and Escalation Policy
+Policy ID: HR-POL-010
+Effective Date: 2024-01-01
+Last Reviewed: 2024-08-15
+Audience: All Employees
+Department: Human Resources
+Country: United States
+
+---
+
+1. PURPOSE
+
+This policy provides a structured process for employees to raise workplace grievances — concerns about their employment, working conditions, treatment by colleagues or managers, or company policies. The company is committed to addressing grievances promptly, fairly, and confidentially.
+
+A grievance is a formal complaint raised by an employee about a workplace matter. It is distinct from a harassment or discrimination complaint (covered by HR-POL-008), though the two processes may overlap if the grievance involves such conduct.
+
+---
+
+2. TYPES OF GRIEVANCES
+
+Examples of matters that may be raised as a grievance include:
+
+- Disagreement with a management decision (e.g., work allocation, working conditions, schedule)
+- Concerns about unfair treatment that does not rise to the level of discrimination or harassment
+- Disputes regarding pay, leave entitlements, or contract terms
+- Concerns about application of a company policy
+- Interpersonal conflicts with colleagues or managers
+- Concerns about health and safety in the workplace
+
+---
+
+3. INFORMAL RESOLUTION (STEP 1)
+
+Before raising a formal grievance, employees are encouraged to attempt informal resolution:
+
+- If the grievance is with a peer: raise it directly with that person in a calm, private conversation
+- If the grievance involves a manager: raise it with that manager directly, or with the next level manager (skip-level) if speaking directly would be uncomfortable
+- HR is available as a neutral resource to help facilitate informal resolution without triggering a formal process
+
+Many grievances can be resolved quickly at this stage. Informal resolution does not affect the employee's right to raise a formal grievance if the matter is unresolved.
+
+---
+
+4. FORMAL GRIEVANCE PROCEDURE (STEPS 2–4)
+
+Step 2 — Written Complaint:
+- Employee submits a written grievance to HR via the HR portal or by email to hr@company.com
+- The grievance should clearly describe: the nature of the concern, relevant dates and events, people involved, any previous informal steps taken, and the outcome desired
+- HR acknowledges receipt within 2 business days
+
+Step 3 — Grievance Hearing:
+- HR arranges a grievance hearing within 10 business days of receipt
+- The employee may be accompanied by a colleague or trade union representative (where applicable)
+- The hearing is not a disciplinary meeting; its purpose is to understand the grievance fully
+- The manager responsible for the area of concern may be asked to provide information
+
+Step 4 — Decision:
+- HR issues a written decision within 10 business days of the hearing
+- The decision will explain what was found, what action (if any) will be taken, and the reasoning
+- Where the grievance relates to a specific individual, disciplinary action may be taken separately
+
+---
+
+5. APPEAL PROCESS (STEP 5)
+
+If the employee is not satisfied with the outcome of the grievance hearing, they may appeal in writing to the HR Director within 5 business days of receiving the decision.
+
+The appeal will be heard by a more senior HR representative or the department VP who was not previously involved in the matter. A decision is issued within 15 business days of the appeal hearing. The appeal decision is final.
+
+---
+
+6. GRIEVANCES INVOLVING MANAGERS
+
+Where the grievance is about the employee's direct manager:
+- The grievance is submitted directly to HR, bypassing the manager entirely
+- HR assigns a different HR Business Partner to handle the case
+- The manager is not informed of the grievance until the investigation stage requires it
+
+Where the grievance is about a senior leader (VP+):
+- The grievance is submitted to the Chief People Officer or their delegate
+- An external investigator may be appointed to ensure independence
+
+---
+
+7. CONFIDENTIALITY
+
+All aspects of the grievance process are kept confidential to the extent possible. Employees are asked not to discuss the details of their grievance with colleagues during the process to protect the integrity of the investigation. Breaching confidentiality may limit the company's ability to resolve the matter effectively.
+
+---
+
+8. TIMESCALES
+
+| Stage | Timescale |
+|---|---|
+| Acknowledgement of written grievance | 2 business days |
+| Grievance hearing arranged | 10 business days from receipt |
+| Written decision issued | 10 business days from hearing |
+| Appeal hearing | 10 business days from appeal submission |
+| Appeal decision | 15 business days from appeal hearing |
+
+If any timescale cannot be met, HR will communicate the reason and revised timeline to the employee.
+
+---
+
+9. PROTECTION FROM DETRIMENT
+
+Employees who raise grievances in good faith are protected from detriment. Taking any adverse action against an employee for raising a grievance — including negative performance reviews, changes in duties, exclusion, or intimidation — is a violation of this policy and may itself constitute a separate grievance or disciplinary matter.
+
+---
+
+10. KEEPING RECORDS
+
+HR maintains a confidential record of all formal grievances, hearings, decisions, and appeals. These records are retained for 5 years. Records are used to identify patterns or systemic issues and to inform improvements to company policies and practices.
+
+---
+
+Contact HR at hr@company.com or extension 4400 to raise a concern or ask about the grievance process.

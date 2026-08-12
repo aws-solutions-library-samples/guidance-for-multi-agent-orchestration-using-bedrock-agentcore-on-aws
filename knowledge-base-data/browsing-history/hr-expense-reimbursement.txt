@@ -1,0 +1,134 @@
+Policy Title: Business Expense Reimbursement Policy
+Policy ID: HR-POL-016
+Effective Date: 2024-01-01
+Last Reviewed: 2024-10-01
+Audience: All Employees
+Department: Finance / Human Resources
+Country: United States
+
+---
+
+1. PURPOSE
+
+This policy defines what constitutes a reimbursable business expense, spending limits, the approval and submission process, and timelines for reimbursement. The company reimburses employees for reasonable, necessary expenses incurred in the course of legitimate business activities.
+
+---
+
+2. GENERAL PRINCIPLES
+
+- Expenses must be ordinary, necessary, and directly related to conducting company business
+- Employees must seek the most cost-effective option that meets the business need
+- Receipts are required for all expenses over $25
+- Expenses must be submitted within 30 days of being incurred
+- Manager pre-approval is required for any single expense over $500
+
+---
+
+3. TRAVEL EXPENSES
+
+Air Travel:
+- Economy class for all domestic flights
+- Economy class for international flights under 6 hours
+- Business class permitted for international flights over 6 hours with VP approval
+- Book through the company's preferred travel portal (travel.company.internal) for best rates
+- Tickets must be purchased at least 14 days in advance where possible to minimise cost
+
+Hotel:
+- Nightly cap: $200 (domestic) | $250 (international, markets vary — consult Finance)
+- Book through the travel portal or with a company credit card
+- Incidental charges (mini-bar, personal entertainment, laundry beyond 5 days) are not reimbursable
+
+Ground Transportation:
+- Rideshare or taxi to/from airport: reimbursable
+- Personal vehicle mileage: reimbursed at the current IRS standard mileage rate (67 cents/mile in 2024)
+- Car rental: permitted when other options are impractical; standard category only; decline the rental company's insurance (company's corporate insurance applies)
+- Tolls and parking: reimbursable with receipt
+
+Per Diem (Meals during travel):
+- $75/day for domestic travel
+- $100/day for international travel
+- Per diem covers breakfast, lunch, and dinner; receipts not required for per diem
+- If a meal is provided by the company or a client, the per diem is reduced by: $15 (breakfast), $20 (lunch), $40 (dinner)
+
+---
+
+4. MEALS AND ENTERTAINMENT
+
+Business Meals (with clients, prospects, or colleagues for a clear business purpose):
+- Up to $100 per person including drinks and tip
+- Meals above $100/person require manager pre-approval
+- Always record the business purpose and attendees in the expense report
+- Alcohol is reimbursable as part of a business meal (up to one drink per person) but not independently
+
+Team Meals / Celebrations:
+- Manager-organised team meals for performance recognition, onboarding, or team building
+- Up to $75 per person
+- Submit via expense report with attendee list and purpose
+
+---
+
+5. OFFICE AND SUPPLIES
+
+- Office supplies for home office use: up to $50/month without pre-approval
+- Equipment requests (monitor, keyboard, webcam) must go through IT (not via expense report)
+- Subscriptions and software: only company-approved tools; personal subscriptions are not reimbursable (request additions via IT)
+
+---
+
+6. PROFESSIONAL DEVELOPMENT
+
+- Conference registration and attendance: reimbursable with manager pre-approval
+- Professional membership fees: up to $300/year per membership, with manager pre-approval
+- Books and publications directly relevant to the role: up to $100/year without pre-approval
+- Tuition and certification fees: see HR-POL-012 for the separate reimbursement process
+
+---
+
+7. NON-REIMBURSABLE EXPENSES
+
+The following expenses are never reimbursed:
+
+- Personal entertainment (movies, concerts, sporting events without a business purpose)
+- Fines, penalties, or traffic violations
+- Childcare or pet care
+- Clothing (except protective equipment required by the role)
+- Personal hygiene items
+- Gym memberships (handled separately via the Wellness benefit — see HR-POL-007)
+- Gifts for colleagues or clients above $50 (see HR-POL-004)
+- First-class upgrades not pre-approved
+
+---
+
+8. EXPENSE SUBMISSION PROCESS
+
+1. Gather all receipts (original or scanned; credit card statements alone are not sufficient)
+2. Log in to the expense portal (expenses.company.internal) or use the Concur mobile app
+3. Create a new expense report, categorise each item, enter business purpose
+4. Attach receipts; for per diem, no receipts required
+5. Submit to manager for approval
+6. Manager approves and routes to Finance
+7. Reimbursement paid via direct deposit within 7 business days of Finance approval
+
+Expenses submitted more than 30 days after being incurred require VP approval and a written explanation.
+
+---
+
+9. COMPANY CREDIT CARD
+
+Employees with frequent business travel may apply for a company credit card (Visa corporate card). Eligibility: manager role or above, or frequent travel needs assessed by Finance.
+
+- Card used exclusively for business expenses
+- Monthly reconciliation required within 5 business days of statement date
+- Personal charges on the card must be reimbursed to the company within 15 business days
+- Misuse of the company card may result in disciplinary action and card revocation
+
+---
+
+10. FRAUD AND MISUSE
+
+Submitting false, inflated, or duplicate expense claims constitutes fraud and will result in disciplinary action up to and including termination. Significant amounts may be referred for legal action. All expense reports are subject to audit by Finance and Internal Audit.
+
+---
+
+Contact Finance at finance@company.com or extension 4800 for expense questions.
+Contact HR at hr@company.com or extension 4400 for policy questions.

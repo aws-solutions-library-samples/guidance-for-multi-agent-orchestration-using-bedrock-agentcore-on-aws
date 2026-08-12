@@ -1,0 +1,118 @@
+Policy Title: Disciplinary Procedure
+Policy ID: HR-POL-013
+Effective Date: 2024-01-01
+Last Reviewed: 2024-08-01
+Audience: All Employees, Managers
+Department: Human Resources
+Country: United States
+
+---
+
+1. PURPOSE
+
+This procedure sets out the steps the company will take when an employee's conduct or performance falls below the required standard. The goal is to provide a fair, consistent, and transparent process that gives employees an opportunity to improve while protecting the company's legitimate interests.
+
+This procedure applies to conduct issues (misconduct). Performance issues are addressed separately under the Performance Improvement Plan process (see HR-POL-003).
+
+---
+
+2. PRINCIPLES
+
+- Employees will be informed of the concern before any formal disciplinary meeting
+- Employees have the right to be accompanied by a colleague or trade union representative (where applicable) at any formal disciplinary meeting
+- No disciplinary action will be taken without a proper investigation (except summary dismissal for gross misconduct)
+- The company will act promptly and avoid unnecessary delays
+- Actions are proportionate to the severity of the misconduct and consistent with how similar cases have been handled
+
+---
+
+3. TYPES OF MISCONDUCT
+
+Minor Misconduct (examples):
+- Persistent lateness or unexplained absence
+- Failure to follow reasonable instructions
+- Minor breach of company policy (e.g., dress code, personal use of company resources beyond incidental levels)
+- Poor time management or failure to meet deadlines without reasonable excuse
+
+Serious Misconduct (examples):
+- Bullying, intimidation, or harassment (below the threshold for gross misconduct)
+- Repeated minor misconduct after warnings
+- Deliberate breach of health and safety rules
+- Dishonesty or misrepresentation (not involving financial fraud)
+- Serious insubordination
+
+Gross Misconduct (examples):
+- Theft, fraud, or deliberate falsification of records
+- Physical violence or threatening behaviour
+- Sexual harassment
+- Serious breach of data protection or confidentiality
+- Working under the influence of alcohol or controlled substances
+- Wilful damage to company property
+- Serious breach of IT security policies
+
+Gross misconduct may result in summary dismissal (immediate termination without notice or payment in lieu of notice).
+
+---
+
+4. INFORMAL WARNING (STAGE 0)
+
+For minor misconduct or a first instance of low-level concern, the manager may address the matter informally through a private conversation. The manager explains the concern, the required improvement, and the consequences if the behaviour continues. This conversation is documented in writing and a copy held on file, but it is not a formal warning.
+
+If the behaviour continues or recurs after an informal warning, the formal disciplinary procedure begins.
+
+---
+
+5. FORMAL DISCIPLINARY PROCEDURE
+
+Stage 1 — Investigation:
+- HR assigns an investigating manager (not the employee's direct manager if possible)
+- The investigator collects facts: interviews the employee, witnesses, and reviews relevant evidence
+- The employee is informed of the allegation(s) and given an opportunity to respond during the investigation
+- Investigation completed within 10 business days where possible
+- Employee may be suspended on full pay during the investigation if there is a risk to the investigation's integrity or other employees
+
+Stage 2 — Disciplinary Hearing:
+- HR provides written notice of the hearing at least 3 business days in advance
+- Notice includes: the allegation(s), the evidence to be considered, and the employee's rights (right to be accompanied, right to present their case)
+- At the hearing: manager presents the case; employee has full opportunity to respond, present evidence, and call witnesses
+- Hearing is documented; a written record is provided to the employee
+
+Stage 3 — Outcome:
+Following the hearing, the outcome will be one of the following, communicated in writing within 5 business days:
+
+| Outcome | When Used |
+|---|---|
+| No action | Allegation not substantiated |
+| Informal counselling | Minor concern; formal action not warranted |
+| First Written Warning | First substantiated instance of misconduct; valid for 12 months |
+| Final Written Warning | Second instance, or serious first instance; valid for 12 months |
+| Summary Dismissal | Gross misconduct; immediate termination |
+| Dismissal with Notice | Serious misconduct after final written warning |
+
+---
+
+6. APPEAL RIGHTS
+
+Employees have the right to appeal any formal disciplinary outcome within 5 business days of receiving the written decision. Appeals are submitted in writing to HR stating the grounds for appeal.
+
+Appeals are heard by a manager or HR representative not previously involved. The appeal decision is final and communicated within 15 business days of the appeal hearing.
+
+---
+
+7. ACTIVE WARNINGS AND RECORDS
+
+Formal written warnings are retained on the employee's HR file. After the validity period (12 months), the warning is considered spent and cannot be referenced in future disciplinary proceedings. Spent warnings may be retained on file for record-keeping purposes but will be marked as spent.
+
+Dismissed employees' disciplinary records are retained for 5 years after termination.
+
+---
+
+8. SPECIAL CASES
+
+Concurrent criminal proceedings: The company's disciplinary procedure may run in parallel with any criminal investigation. The company will not simply wait for a criminal verdict before taking disciplinary action where the balance of evidence on the company's standards justifies action.
+
+Union representation: Where an employee is a union member, the company will liaise with the relevant trade union representative in accordance with applicable law and any collective bargaining agreement.
+
+---
+
+Contact HR at hr@company.com or extension 4400 for guidance on this procedure.

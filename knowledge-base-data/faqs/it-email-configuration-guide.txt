@@ -1,0 +1,194 @@
+IT Guide: Email Configuration and Outlook Setup
+Document ID: IT-TG-013
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide covers setting up Outlook, configuring email on mobile devices, managing mailbox size, setting up automatic replies, creating rules, and troubleshooting common email issues.
+
+---
+
+1. SETTING UP OUTLOOK (DESKTOP)
+
+Company laptops come with Outlook pre-installed and pre-configured. If Outlook was never set up or you need to set it up on a new device:
+
+Windows:
+1. Open Outlook from the Start menu
+2. Outlook automatically detects your corporate email via Exchange AutoDiscover
+3. Enter your corporate password and approve the MFA prompt
+4. Outlook downloads your mailbox (may take 5–15 minutes for initial sync depending on mailbox size)
+5. Set your display preferences: File > Options > Mail — configure Conversation View, message preview length, reading pane position
+
+Mac:
+1. Open Outlook from Applications
+2. Click "Add Account" > enter your corporate email address
+3. Outlook auto-discovers your Exchange mailbox
+4. Sign in with your corporate password + MFA
+5. Your mailbox begins syncing
+
+Manual configuration (if AutoDiscover fails):
+Rarely needed, but if required:
+- Account type: Microsoft 365 / Exchange
+- Email: your.name@company.com
+- Server: outlook.office365.com
+- Authentication: Modern Authentication (OAuth)
+
+---
+
+2. SETTING UP EMAIL ON MOBILE DEVICES
+
+The Microsoft Outlook app is recommended for both iOS and Android. Do not use the device's built-in Mail app — it does not support all security policies (e.g., remote wipe on device loss).
+
+iOS (iPhone / iPad):
+1. Download "Microsoft Outlook" from the App Store
+2. Open Outlook > "Get Started" > "Add Account"
+3. Enter your corporate email address
+4. Sign in with your password + MFA
+5. Allow Outlook to access notifications, contacts, and calendar
+6. Your mailbox syncs within minutes
+
+Android:
+1. Download "Microsoft Outlook" from Google Play
+2. Open Outlook > "Get Started" > enter your corporate email
+3. Sign in with your password + MFA
+4. Allow requested permissions (calendar, contacts)
+
+Note: Personal devices must be enrolled in MDM (see IT-TG-014) to access corporate email. If Outlook refuses to sync and shows "Device not compliant," enrol in the Company Portal app first.
+
+---
+
+3. MAILBOX STORAGE AND MANAGEMENT
+
+Standard mailbox quota: 50 GB per user
+
+Check current usage:
+Outlook desktop: File > Account Settings > Account Settings > Data Files — view the size of your .ost file
+Outlook web: mail.company.com > Settings (gear icon) > View all Outlook settings > General > Storage — shows current usage and quota
+
+When your mailbox is near full:
+- You will receive warning emails at 45 GB and 49 GB
+- At 50 GB, you cannot send or receive new emails until space is freed
+
+How to free up mailbox space:
+
+1. Empty Deleted Items and Junk folders:
+Right-click each folder > "Empty Folder." These folders count toward your quota even though the items "feel" deleted.
+
+2. Remove large attachments:
+Outlook desktop: View > View Settings > Filter > "Messages with attachments only." Sort by Size (descending). Move large emails with attachments to OneDrive:
+- Save attachment to OneDrive
+- Replace with a link in the email body
+- Delete the original attachment from the email (forward the modified email to yourself, delete the original)
+
+3. Archive old emails:
+File > Tools > Mailbox Cleanup > "Archive items older than [date]." Archived emails are saved locally (.pst file) or in the Online Archive (if enabled). Archived mail does not count against your 50 GB quota.
+
+4. Request mailbox expansion (last resort):
+Submit a request at helpdesk.company.internal for an additional 25 GB (total 75 GB). Requires manager approval and legitimate business justification (e.g., compliance requirement to retain emails, role-specific heavy correspondence volume).
+
+---
+
+4. AUTOMATIC REPLIES (OUT-OF-OFFICE)
+
+Setting up automatic replies for vacation, travel, or sick leave:
+
+Outlook desktop:
+File > Automatic Replies (or "Out of Office") > "Send automatic replies" > enter your message > set date range > OK.
+
+Outlook web:
+mail.company.com > Settings (gear icon) > Automatic replies > toggle On > enter message > set date range > Save.
+
+Tip: Set two messages — one for internal senders (colleagues) and one for external senders (clients). The external message should be more formal and provide an alternative contact.
+
+Best practices:
+- Include the dates you will be away
+- Provide an alternative contact for urgent matters: "For urgent assistance, please contact [Name] at [email]."
+- State when you will respond: "I will respond to emails upon my return on [date]."
+- Turn off automatic replies when you return (they do not always turn off automatically if your return is delayed)
+
+---
+
+5. EMAIL RULES AND FOLDERS
+
+Create rules to automatically organize incoming mail:
+
+Outlook desktop:
+1. Right-click an email from the sender or with a keyword you want to filter
+2. "Rules" > "Create Rule"
+3. Set conditions: from specific person, subject contains, sent to distribution list, etc.
+4. Set actions: move to folder, flag, forward, delete
+5. Click OK — rule applies immediately to future emails
+
+Outlook web:
+Settings > View all Outlook settings > Mail > Rules > Add new rule.
+
+Common useful rules:
+- Move newsletters to a "Reading" folder
+- Flag emails where you are CC'd (not TO'd) for later review
+- Auto-forward emails from specific senders to a colleague when you're on extended leave
+- Auto-categorize emails from specific projects or clients
+
+---
+
+6. EMAIL SIGNATURES
+
+Company email signatures follow a standard template for brand consistency. The standard template is pre-configured on your account. To edit:
+
+Outlook desktop:
+File > Options > Mail > Signatures > select your default signature > edit.
+
+Outlook web:
+Settings > View all Outlook settings > Compose and reply > Email signature.
+
+Required elements (per company policy):
+- Full name
+- Job title
+- Department
+- Phone number (office line or mobile if provided by the company)
+- Company logo (download from the G: drive > Communications > Brand Assets)
+
+Do not include:
+- Personal social media links
+- Personal pronouns (these belong in your display name or profile, not the signature)
+- Inspirational quotes or disclaimers beyond the standard company confidentiality footer
+
+---
+
+7. SHARED MAILBOXES AND DISTRIBUTION LISTS
+
+Shared mailboxes (e.g., info@company.com, support@company.com):
+If you are granted access to a shared mailbox:
+- Outlook desktop: the shared mailbox appears automatically in your folder pane after signing out and back in
+- Outlook web: mail.company.com — the shared mailbox appears in the left pane under your personal mailbox
+
+Sending from a shared mailbox:
+- Outlook desktop: click "New Email" > From dropdown > select the shared mailbox address
+- Outlook web: click "New message" > From dropdown > select the shared mailbox
+
+To request access to a shared mailbox, submit a request at helpdesk.company.internal > "Access Requests" > "Shared Mailbox Access."
+
+Distribution lists / groups:
+Join or leave company distribution lists via groups.company.internal (self-service for non-confidential groups). Restricted groups require manager approval.
+
+---
+
+8. TROUBLESHOOTING: EMAILS NOT SENDING
+
+Check the Outbox:
+If an email is stuck in the Outbox (Outlook left pane), it blocks all subsequent sends:
+- Open the Outbox
+- Right-click the stuck message > "Move to Drafts"
+- Edit and resend (remove large attachments if present — see Section 3)
+
+The 25 MB attachment limit:
+You cannot send attachments larger than 25 MB via email. Instead, save the file to OneDrive and share a link. Outlook has a built-in "Attach as OneDrive file" option when adding an attachment.
+
+Check your internet connection:
+If "Working Offline" is shown in the Outlook status bar (bottom right), click it to toggle back online.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for email configuration support.

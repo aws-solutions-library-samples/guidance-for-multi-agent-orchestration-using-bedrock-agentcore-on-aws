@@ -1,0 +1,156 @@
+Policy Title: New Employee Onboarding Guide
+Policy ID: HR-POL-002
+Effective Date: 2024-01-01
+Last Reviewed: 2024-10-15
+Audience: New Employees, Managers
+Department: Human Resources
+Country: United States
+
+---
+
+1. OVERVIEW
+
+This guide describes the onboarding process for all new employees joining the company. It covers pre-arrival preparation, the first day, the first 30 days, and the 60/90-day milestones. The goal is to ensure every new hire is set up for success with the right tools, access, context, and relationships from day one.
+
+---
+
+2. PRE-ARRIVAL (BEFORE DAY 1)
+
+HR Responsibilities:
+- Send the offer letter and employment contract for electronic signature via DocuSign at least 5 business days before the start date
+- Initiate IT provisioning request: laptop, email account, system access
+- Send the new hire a welcome email including: start date, reporting location or remote login instructions, dress code, parking or transit information, and a first-day agenda
+- Add the new hire to the company directory and relevant Slack/Teams channels
+
+Manager Responsibilities:
+- Assign an onboarding buddy from the team
+- Schedule a 1:1 welcome meeting for Day 1
+- Prepare a 30-60-90 day plan outline
+- Ensure desk or remote workspace is ready with required equipment
+
+New Employee:
+- Complete all required pre-employment forms via the HR portal (I-9, W-4, direct deposit, emergency contact)
+- Review the Employee Handbook sent via email
+- Complete mandatory background check if not already done
+
+---
+
+3. DAY 1
+
+Morning:
+- Report to reception or log in to the virtual onboarding session at 9:00 AM
+- Meet with HR for a 90-minute orientation covering: company overview, mission and values, org structure, HR systems walkthrough, benefits enrolment, and compliance training schedule
+- Receive laptop, security badge, and access credentials from IT (or confirm remote setup is complete)
+
+Afternoon:
+- Meet with direct manager for role overview, team introductions, and first-week priorities
+- Meet onboarding buddy for an informal welcome and Q&A
+- Complete IT security training module (mandatory, ~45 minutes) via the Learning Management System (LMS)
+- Review team norms, communication tools, and meeting cadences
+
+End of Day 1 Checklist:
+- [ ] Email account active and accessible
+- [ ] HR portal login confirmed
+- [ ] Slack/Teams access confirmed
+- [ ] IT security training started
+- [ ] Benefits enrolment window open (30-day window from start date)
+
+---
+
+4. FIRST 30 DAYS
+
+Learning Objectives:
+- Understand the company's products, services, and key customers
+- Meet all immediate team members and key stakeholders across the business
+- Complete all mandatory compliance training (see Section 7)
+- Get familiar with core tools: email, calendar, project management software, HRIS
+
+Required Activities:
+- Complete the company culture and values e-learning module (Week 1)
+- Attend at least one all-hands or town hall meeting
+- Shadow at least two cross-functional colleagues to understand how teams interact
+- Submit a completed 30-day check-in form via the HR portal
+
+Manager Check-in (Week 2 and Week 4):
+- Review initial performance expectations and success metrics
+- Discuss any access, tool, or knowledge gaps
+- Confirm the 60-day plan is understood and agreed
+
+---
+
+5. DAYS 31–60
+
+Focus Areas:
+- Begin contributing independently to assigned projects
+- Build relationships with stakeholders outside immediate team
+- Attend all scheduled team meetings and contribute actively
+- Identify any training needs and discuss with manager
+
+60-Day Review:
+- Informal performance discussion with manager
+- Assessment against the 30-day plan
+- Agreement on goals for the next 30 days
+- Manager submits a brief 60-day progress note via the HR portal
+
+---
+
+6. DAYS 61–90
+
+Focus Areas:
+- Demonstrate increasing autonomy and ownership of responsibilities
+- Identify one area for process improvement or contribution beyond the immediate role
+- Complete any remaining mandatory training
+
+90-Day Review:
+- Formal review meeting with manager and HR
+- Structured feedback on performance, culture fit, and development areas
+- Agreement on first formal performance goals for the remainder of the year
+- Confirmation that probationary period is satisfactorily completed (if applicable)
+
+---
+
+7. MANDATORY COMPLIANCE TRAINING (FIRST 30 DAYS)
+
+All new employees must complete the following training modules via the LMS within their first 30 days:
+
+| Module | Duration | Due |
+|---|---|---|
+| IT Security Awareness | 45 min | Day 1 |
+| Data Privacy and GDPR/CCPA | 30 min | Week 1 |
+| Code of Conduct and Ethics | 20 min | Week 1 |
+| Anti-Harassment and Discrimination | 45 min | Week 2 |
+| Workplace Health and Safety | 30 min | Week 2 |
+| Information Security Policies | 20 min | Week 3 |
+
+Failure to complete mandatory training within the required timeframe will be escalated to the employee's manager.
+
+---
+
+8. BENEFITS ENROLMENT
+
+New employees have a 30-day window from their start date to enrol in company benefits including health insurance, dental, vision, and the 401(k) plan. After 30 days, changes can only be made during the annual open enrolment period or following a qualifying life event.
+
+To enrol: log in to the HR portal > Benefits > Open Enrolment.
+
+HR is available to walk through plan options individually. Schedule a benefits consultation via hr@company.com.
+
+---
+
+9. KEY CONTACTS
+
+- HR Generalist (onboarding): hr@company.com | ext. 4400
+- IT Helpdesk (access and equipment): helpdesk@company.com | ext. 5500
+- Payroll queries: payroll@company.com | ext. 4450
+- Facilities (desk, parking, badge): facilities@company.com | ext. 4600
+
+---
+
+10. ONBOARDING BUDDY PROGRAM
+
+Every new hire is assigned an onboarding buddy — a peer (not a direct manager) from the same or an adjacent team. The buddy's role is informal: answer day-to-day questions, make introductions, and help the new hire feel comfortable. The buddy relationship typically spans the first 90 days.
+
+If you would like a different buddy or have not been assigned one by Day 1, contact HR immediately.
+
+---
+
+Contact HR at hr@company.com or extension 4400 with any questions about onboarding.

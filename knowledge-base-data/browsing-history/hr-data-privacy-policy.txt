@@ -1,0 +1,157 @@
+Policy Title: Employee Data Privacy Policy
+Policy ID: HR-POL-019
+Effective Date: 2024-01-01
+Last Reviewed: 2024-09-01
+Audience: All Employees
+Department: Human Resources / Information Security
+Country: United States
+
+---
+
+1. PURPOSE
+
+This policy explains how the company collects, uses, stores, and protects employee personal data in compliance with applicable data protection laws including GDPR (for EEA employees), CCPA (for California residents), and other relevant privacy regulations.
+
+---
+
+2. WHAT DATA WE COLLECT
+
+The company collects and processes the following types of employee data:
+
+Personal identifiers:
+- Name, date of birth, social security number or national ID
+- Home address, email, phone number
+- Emergency contact information
+- Photographs (for security badges, directory)
+
+Employment data:
+- Job title, department, reporting structure
+- Start date, tenure, employment status (full-time, part-time, contractor)
+- Salary, bonus, benefits elections
+- Performance reviews, disciplinary records, training completion
+- Attendance, leave records, time worked
+
+IT and communications data:
+- Company email, calendar, and communication logs
+- Login activity, system access logs
+- Activity on company devices and networks (in accordance with IT Acceptable Use Policy IT-POL-001)
+
+Sensitive personal data (collected only where necessary and lawful):
+- Health information for benefits administration, disability accommodations, or workplace injury reporting
+- Diversity data (voluntarily provided for EEO reporting)
+
+---
+
+3. HOW WE USE EMPLOYEE DATA
+
+Data is used for legitimate business purposes, including:
+
+- Administration of employment (payroll, benefits, performance management)
+- Legal and regulatory compliance (tax reporting, EEO compliance, labour law obligations)
+- Workforce planning and analytics
+- Security and IT systems management
+- Internal communications
+- Health and safety obligations
+
+We do not use employee data for purposes unrelated to employment without explicit consent.
+
+---
+
+4. DATA SHARING
+
+Employee data may be shared with:
+
+- Payroll and benefits providers (ADP, Fidelity, health insurance carriers)
+- IT and cloud service providers (Microsoft, Google, HR system vendors)
+- Legal and financial advisors (where required for professional services)
+- Government agencies and regulators (where required by law)
+- Law enforcement (in response to valid legal requests or to protect company interests)
+
+All third-party processors are contractually required to protect employee data in accordance with applicable law and company standards. We do not sell employee data.
+
+---
+
+5. DATA RETENTION
+
+Employee data is retained for the duration of employment and for the following periods after termination:
+
+| Data Type | Retention Period |
+|---|---|
+| Payroll and tax records | 7 years |
+| Performance reviews and disciplinary records | 5 years |
+| Benefits and health information | 7 years |
+| Employment contracts and job offers | Permanent (redacted of sensitive data after 7 years) |
+| Time and attendance records | 5 years |
+| Training records | 5 years |
+
+After retention periods expire, data is securely deleted or anonymised.
+
+---
+
+6. EMPLOYEE RIGHTS
+
+Under applicable data protection laws, employees have the following rights:
+
+Access: Request a copy of personal data held about you
+Correction: Request correction of inaccurate data
+Deletion: Request deletion of data (subject to legal retention obligations)
+Objection: Object to processing for specific purposes
+Portability: Receive personal data in a machine-readable format (where technically feasible)
+Restriction: Request that processing be restricted under certain circumstances
+
+To exercise these rights, submit a request via the HR portal > Privacy > Data Subject Request, or email privacy@company.com.
+
+HR will respond within 30 days (45 days if the request is complex). Some requests may be declined if they conflict with legal obligations or legitimate business interests; reasons will be explained.
+
+---
+
+7. DATA SECURITY
+
+Employee data is protected through:
+
+- Encryption of data at rest and in transit
+- Access controls (data accessible only by authorised personnel on a need-to-know basis)
+- Regular security audits and penetration testing
+- Secure destruction of physical records (shredding)
+- Incident response procedures in the event of a data breach
+
+Employees must report any suspected unauthorised access to personal data immediately to the IT Helpdesk (ext. 5500) and HR (ext. 4400).
+
+---
+
+8. MONITORING AND SURVEILLANCE
+
+The company may monitor the use of company IT systems and equipment to ensure compliance with policies, protect company assets, and meet legal obligations. Monitoring may include:
+
+- Email and communication content (when there is reasonable suspicion of policy violation)
+- Website browsing history
+- Login activity and file access logs
+- CCTV in common areas and entrances (not in private areas such as restrooms)
+
+Employees are notified of CCTV presence by signage. Monitoring is conducted in accordance with applicable law and is proportionate to legitimate business needs. Personal devices used for work (BYOD) are monitored only if enrolled in the company's Mobile Device Management (MDM) programme.
+
+---
+
+9. DATA BREACH NOTIFICATION
+
+If a data breach occurs involving employee personal data, the company will:
+- Contain and investigate the breach
+- Notify affected employees within 72 hours (or as required by applicable law)
+- Notify relevant data protection authorities where required
+- Take steps to mitigate harm (e.g., credit monitoring services if social security numbers are compromised)
+
+---
+
+10. INTERNATIONAL DATA TRANSFERS
+
+For employees located outside the United States, personal data may be transferred to and processed in the United States where the company is headquartered. Such transfers are protected by:
+- Standard Contractual Clauses (EU Commission-approved)
+- Adequacy decisions (where applicable)
+- Employee consent (where required)
+
+Employees in the EEA or UK may contact the Data Protection Officer at dpo@company.com with concerns about international data transfers.
+
+---
+
+Contact the Data Protection Officer at dpo@company.com for questions about data privacy.
+Contact HR at hr@company.com or extension 4400 for questions about employee data handling.

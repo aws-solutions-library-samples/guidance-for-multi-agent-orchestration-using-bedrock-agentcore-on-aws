@@ -1,0 +1,160 @@
+IT Guide: Device Enrollment and Mobile Device Management (MDM)
+Document ID: IT-TG-014
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide explains the company's Mobile Device Management (MDM) programme — what it is, how to enrol your device, what the company can and cannot see, and how to maintain device compliance.
+
+---
+
+1. WHAT IS MDM?
+
+Mobile Device Management (MDM) is a security framework that allows IT to configure and enforce security policies on devices that access company data. The company uses Microsoft Intune as its MDM platform.
+
+MDM is required for:
+- Any personal device (phone, tablet, personal laptop) used to access corporate email, Teams, OneDrive, or any other company resource
+- Company-issued mobile phones
+- Personal computers used for company work (BYOD laptops)
+
+Company-issued laptops are enrolled in MDM automatically during setup — you do not need to manually enrol them.
+
+---
+
+2. WHAT MDM CAN AND CANNOT DO
+
+What IT CAN do via MDM:
+- Verify that your device meets security requirements (OS version, screen lock, encryption)
+- Push company apps (Outlook, Teams, Authenticator) to your device
+- Remotely lock or wipe your device if it is reported lost or stolen
+- View device compliance status (e.g., "compliant" or "not compliant")
+- On company-issued devices: manage all device settings and applications
+
+What IT CANNOT do via MDM on personal devices:
+- Read your personal emails, texts, or messages
+- View your personal photos, files, or browsing history
+- Access your personal apps or personal accounts
+- Track your physical location
+- View personal data outside of company-managed apps
+
+MDM on personal devices uses a "managed apps" model — only company-managed applications (Outlook, Teams, OneDrive) are subject to company policies. Your personal apps and data are isolated and inaccessible to IT.
+
+---
+
+3. ENROLLING A PERSONAL MOBILE DEVICE (IPHONE / IPAD)
+
+Step 1 — Install the Company Portal app:
+App Store > search "Company Portal" (published by Microsoft) > Install.
+
+Step 2 — Open Company Portal and sign in:
+Open Company Portal > "Sign in" > enter your corporate email address > sign in with your password + MFA.
+
+Step 3 — Begin device enrollment:
+Company Portal > "Devices" > "Set up your [Device Name]" > follow the prompts.
+
+Step 4 — Install the MDM profile:
+You will be redirected to Settings to install a management profile. Settings > General > VPN & Device Management > install the profile. Enter your device passcode when prompted. Tap "Trust" to confirm.
+
+Step 5 — Complete enrollment:
+Return to Company Portal. The app will verify compliance and show your device as compliant (green checkmark) within 5 minutes.
+
+Step 6 — Install company apps:
+Company Portal > "Apps" — install Outlook, Teams, OneDrive, and Microsoft Authenticator if not already present.
+
+---
+
+4. ENROLLING A PERSONAL ANDROID DEVICE
+
+Step 1 — Install the Company Portal app:
+Google Play > search "Company Portal" (by Microsoft) > Install.
+
+Step 2 — Open Company Portal and sign in:
+Open the app > "Sign in" > corporate email + password + MFA.
+
+Step 3 — Enrol the device:
+Company Portal > "Set up your device" > follow the prompts.
+
+Step 4 — Activate device administrator (required for compliance):
+When prompted, tap "Activate" to grant Company Portal device administrator rights for your work account only. This does not grant access to your personal data.
+
+Step 5 — Verify compliance:
+Company Portal > "Devices" > your device should show "Compliant" (green). If not, see Section 6.
+
+---
+
+5. ENROLLING A PERSONAL WINDOWS COMPUTER (BYOD LAPTOP)
+
+If you use a personal Windows laptop for work, enrol via:
+
+Settings > Accounts > Access work or school > "Connect" > enter your corporate email.
+
+Your personal PC will join as a "workplace-joined" device (not fully domain-joined). This enables access to Microsoft 365 apps and enforces basic compliance checks (encryption, screen lock). IT cannot manage your personal PC as it would a company-issued device.
+
+For full remote work capability from a personal PC, IT recommends using Citrix (citrix.company.com) instead of direct enrollment — Citrix provides a full virtual desktop without any MDM on your personal computer.
+
+---
+
+6. COMMON COMPLIANCE ISSUES
+
+After enrolling, your device must pass compliance checks before you can access company data. Company Portal shows the specific reason if your device is non-compliant.
+
+"Passcode required":
+Your device must have a screen lock with a PIN, password, or biometric. Set a PIN in device security settings.
+- iOS: Settings > Face ID & Passcode > Turn Passcode On
+- Android: Settings > Security > Screen Lock > PIN or Pattern (minimum 6 digits)
+
+"OS version out of date":
+Update your device to the latest OS version.
+- iOS: Settings > General > Software Update
+- Android: Settings > System > Software Update (path varies by manufacturer)
+Tip: Enable automatic updates to prevent this recurring.
+
+"Encryption required":
+- iOS: encryption is automatic when a passcode is set — no additional action needed
+- Android: Settings > Security > Encryption (varies by device; most modern Android devices are encrypted by default)
+- Windows BYOD: enable BitLocker (Control Panel > BitLocker Drive Encryption > Turn on BitLocker)
+
+"Device not compliant after fixing issues":
+Open Company Portal > Devices > your device > "Check compliance" or "Sync." Wait 5 minutes and check again. Changes can take up to 15 minutes to propagate.
+
+---
+
+7. REMOVING MDM ENROLLMENT
+
+When to remove enrollment:
+- You are leaving the company (mandatory — removes company data from your personal device)
+- You are replacing your personal device
+- You no longer use this device for work
+
+How to remove enrollment (personal device):
+iOS: Settings > General > VPN & Device Management > select the MDM profile > "Remove Management."
+Android: Company Portal > Devices > select device > "Remove" > confirm.
+Windows: Settings > Accounts > Access work or school > select your corporate account > Disconnect.
+
+Important: Removing MDM from your personal device will:
+- Remove company apps (Outlook, Teams, OneDrive) and all company data cached on the device
+- Revoke access to corporate email and other resources on that device
+
+Your personal data (photos, personal apps, personal email) is NOT affected.
+
+---
+
+8. COMPANY-ISSUED MOBILE PHONES
+
+Company phones are fully MDM-managed by IT:
+- Apps are pushed automatically (Outlook, Teams, Authenticator, Cisco Jabber, AnyConnect)
+- Screen lock with PIN or biometric is enforced
+- Encrypted by default
+- Remote wipe available if reported lost or stolen
+
+To request a company phone: submit a Hardware Request at helpdesk.company.internal (Director level or above, or with documented business need and manager + HR approval).
+
+For issues with a company phone (app not installing, phone locked, lost phone): call ext. 5500.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for MDM enrollment assistance.
+For urgent lost/stolen device reports (remote wipe required): call ext. 5500 immediately.

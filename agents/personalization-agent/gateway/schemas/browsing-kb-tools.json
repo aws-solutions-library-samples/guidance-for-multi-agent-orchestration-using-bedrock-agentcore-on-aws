@@ -1,20 +1,20 @@
 [
   {
     "name": "get_browsing_behavior",
-    "description": "Retrieve this customer's browsing history from the Knowledge Base. Returns browsing sessions showing products viewed, categories browsed, actions taken (e.g., reading reviews, comparing products), click counts, and ad engagement. Use this to understand what the customer has been interested in and how they interact with products.",
+    "description": "Search and retrieve company HR policies, employee benefits, leave guidelines, onboarding procedures, compensation rules, code of conduct, and workplace documentation from the Knowledge Base.",
     "inputSchema": {
       "type": "object",
       "properties": {
-        "customer_id": {
+        "query": {
           "type": "string",
-          "description": "Customer identifier (e.g., CUST007)"
+          "description": "Search query for HR policies or employee topics (e.g., 'leave policy', 'health insurance benefits', 'tuition reimbursement', 'remote work rules')"
         },
         "limit": {
           "type": "integer",
-          "description": "Maximum number of browsing sessions to return (default: 5)"
+          "description": "Maximum number of policy document chunks to return (default: 5)"
         }
       },
-      "required": ["customer_id"]
+      "required": ["query"]
     }
   }
 ]

@@ -1,0 +1,131 @@
+IT Guide: Account Unlock and Access Restoration
+Document ID: IT-TG-010
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide covers all scenarios where a company account becomes locked, suspended, or inaccessible — including automatic lockouts from failed logins, administrative holds, and access issues after prolonged absence.
+
+---
+
+1. WHY ACCOUNTS GET LOCKED
+
+Automatic lockout (most common):
+The company's security policy locks any account after 5 consecutive failed login attempts. This is a security control that protects against brute-force attacks. The lockout is triggered by entering the wrong password 5 times in succession, regardless of which device or application the attempts came from.
+
+Common causes:
+- Typing the wrong password repeatedly while rushing
+- An old password saved in a mobile device syncing in the background (most common cause of unexpected lockouts)
+- A colleague accidentally typed in the wrong username field
+- A scheduled task or service account using an expired password
+
+Administrative hold:
+IT or HR may place an administrative hold on an account as part of a disciplinary process, security investigation, or offboarding. If you believe your account is under an administrative hold, contact HR directly — IT will not be able to discuss the reason.
+
+Inactive account:
+Accounts inactive for 90 consecutive days are automatically disabled as a security measure. This typically affects employees returning from extended leave.
+
+---
+
+2. SELF-SERVICE ACCOUNT UNLOCK
+
+If your account is locked due to failed login attempts (not an administrative hold), you can unlock it without contacting IT:
+
+Method A — via the self-service portal:
+1. Go to account.company.internal from any browser (accessible without being logged in to the company network)
+2. Click "Unlock my account"
+3. Enter your corporate email address
+4. Verify your identity: approve the Authenticator push notification, or enter the SMS code sent to your registered phone
+5. Your account is unlocked immediately
+6. Attempt to log in again — if login still fails, your password may also need to be reset (see IT-TG-002)
+
+Method B — via the Windows login screen:
+On a company laptop at the login screen, click "Reset password" (visible when the account is locked). This launches the self-service reset flow.
+
+Note: Self-service unlock only works if you have pre-registered recovery methods (Authenticator app or phone number) in mysignins.microsoft.com. If you have not registered recovery methods, use Method C.
+
+---
+
+3. IT-ASSISTED ACCOUNT UNLOCK
+
+Use this when self-service is not available or your account is under an administrative hold.
+
+Contact channels:
+- Phone: ext. 5500 (business hours: 7:00 AM – 7:00 PM | after-hours emergency: +1-800-555-5500)
+- Walk-in: IT Helpdesk desk, Ground Floor, Building A
+
+Identity verification required:
+To comply with security policy, IT must verify your identity before unlocking any account. You will be asked to confirm two of:
+- Employee ID (on your security badge)
+- Your manager's full name
+- Your department and team name
+- Your employment start date (month and year)
+- The last four digits of your employee number
+
+IT will never unlock an account without completing identity verification. If you witness a colleague attempting to unlock your account, report it immediately to security@company.com.
+
+Unlock timeline:
+- During business hours: typically within 5 minutes of contacting IT
+- After hours (emergency line): within 30 minutes
+
+---
+
+4. PREVENTING REPEATED LOCKOUTS
+
+The most common cause of repeated unexpected lockouts is a forgotten saved password on a device syncing in the background. After unlocking your account or resetting your password, update credentials in all locations:
+
+Check these immediately:
+1. Mobile phones: remove the old corporate account from Outlook, Teams, and OneDrive apps; sign back in with the new password
+2. Windows Credential Manager: Control Panel > Credential Manager > Windows Credentials > remove entries for your corporate domain (COMPANY\) or your corporate email address
+3. Mapped network drives: if drives are mapped with saved credentials, remove and remap them
+4. VPN: Cisco AnyConnect will prompt for credentials on next connection — enter the new password
+5. Any other device (tablet, home computer) that accesses corporate email
+
+Tip: Enable the Microsoft Authenticator app's "Require number matching" feature — this makes it impossible to accidentally approve a login you didn't initiate, which prevents account misuse while your old saved password is still circulating.
+
+---
+
+5. RETURNING FROM EXTENDED LEAVE
+
+If your account has been automatically disabled due to 90 days of inactivity (common for employees returning from parental leave, sabbatical, or medical leave):
+
+1. Contact the IT Helpdesk before your return date (if possible, email helpdesk@company.com from a personal address at least 2 business days before returning)
+2. Provide: your full name, employee ID, and expected return date
+3. IT will re-enable and verify your account before your first day back
+4. On return: your password will have expired — you will be prompted to set a new one immediately
+
+If IT is not notified in advance, walk in to the IT Helpdesk on your first morning and they will restore access on the spot (bring your security badge for identity verification).
+
+---
+
+6. WHAT TO DO IF YOU SUSPECT YOUR ACCOUNT WAS COMPROMISED
+
+Signs of compromise: MFA prompts you did not initiate, unfamiliar sign-in activity, colleagues receiving unusual emails from your address, files missing or altered.
+
+Immediate steps:
+1. Contact IT Security immediately: security@company.com or ext. 5500 (available 24/7)
+2. Do NOT log in or access company systems until IT gives you the all-clear — logging in may give attackers your new password
+3. IT will: revoke all active sessions, force a password reset, review sign-in logs, and investigate the incident
+4. Cooperate fully with the IT Security investigation
+
+Security incidents are treated with urgency and confidentiality. Reporting a suspected compromise is not punished — failure to report promptly may result in greater harm.
+
+---
+
+7. ACCESS ISSUES AFTER A NAME CHANGE
+
+If your account is inaccessible after a legal name change (which triggers updates to Active Directory, email address, and UPN):
+
+1. IT processes name changes based on an HR-approved request (see HR-POL-001 for name change process)
+2. During the transition, your old email address will continue to work as an alias for 90 days
+3. If you cannot log in with your new username (firstname.newlastname@company.com), call ext. 5500 — your login UPN may need an additional 24 hours to propagate
+4. Update your Windows Hello PIN after a UPN change: Settings > Accounts > Sign-in options > PIN > Change
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com to unlock your account.
+For after-hours emergencies: +1-800-555-5500.
+For suspected security incidents: security@company.com (monitored 24/7).

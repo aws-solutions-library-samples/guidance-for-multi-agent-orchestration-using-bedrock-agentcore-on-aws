@@ -1,0 +1,140 @@
+IT Guide: Hardware Requests, Replacements, and Equipment Policy
+Document ID: IT-TG-011
+Last Updated: 2024-11-01
+Maintained by: IT Helpdesk Team
+
+---
+
+OVERVIEW
+
+This guide explains how to request new hardware, get a replacement for a faulty device, understand what equipment is company-provided, and how to handle equipment returns.
+
+---
+
+1. COMPANY-PROVIDED EQUIPMENT
+
+All regular employees (full-time and part-time) receive a standard equipment kit:
+
+Standard laptop:
+- Specification depends on role (see Section 2)
+- Pre-configured with company software and security controls
+- Replaced on a 3-year cycle or sooner if faulty
+
+Accessories (provided on request, not automatically):
+- Power adapter (one included with laptop; spare available if travelling frequently)
+- Security cable lock (request from IT if you regularly work in shared spaces)
+
+Not automatically provided:
+- External monitors, keyboard, mouse, docking stations — request separately (see Section 3)
+- Mobile phone — Director level and above, or roles with documented mobility requirements
+- Specialised equipment (e.g., dual monitors for design roles, drawing tablets, GPU laptops for data science) — requires role justification and VP approval
+
+---
+
+2. LAPTOP SPECIFICATIONS BY ROLE
+
+Standard Business (most roles):
+- Dell Latitude 5540 (Windows 11 Pro) or MacBook Air M3 (macOS) — employee's choice
+- 16 GB RAM, 512 GB SSD
+- Intel Core i5 or Apple M3 chip
+
+Power User (engineering, data, finance modelling):
+- Dell Latitude 5540 or MacBook Pro 14" M3 Pro
+- 32 GB RAM, 1 TB SSD
+
+Developer / Data Science:
+- Dell XPS 15 or MacBook Pro 16" M3 Max (requires VP approval for Max spec)
+- 32–64 GB RAM, 1–2 TB SSD
+
+If your current specification is limiting your ability to do your job, speak with your manager about submitting a spec upgrade request.
+
+---
+
+3. REQUESTING ADDITIONAL EQUIPMENT
+
+Submit all hardware requests at helpdesk.company.internal > "Hardware Request."
+
+Standard accessories (manager approval, 5 business day fulfilment if in stock):
+- External monitor (24" or 27" 1080p/1440p)
+- USB-C hub / docking station
+- External keyboard and mouse (standard or ergonomic)
+- Webcam (if your laptop camera is insufficient)
+- USB-C to ethernet adapter (recommended for reliable home VPN/video calls)
+- Noise-cancelling headset (standard: Jabra Evolve2 30; premium: Jabra Evolve2 85 — requires Director approval)
+
+Non-standard hardware (VP approval, variable lead time):
+- Second external monitor (second screens require 32 GB RAM or above — specify in request)
+- Large-format monitor (32"+)
+- Ultrawide monitors
+- Graphics tablet or stylus input device (for design roles)
+- Standing desk converter (also eligible for Wellness benefit reimbursement — see HR-POL-007)
+- Company mobile phone (Director+ or documented business need)
+
+New employee equipment (managed by IT, no request needed):
+Equipment for new hires is provisioned automatically when HR submits the onboarding request in the HR portal. Managers do not need to submit a separate IT request.
+
+---
+
+4. LAPTOP REFRESH (3-YEAR CYCLE)
+
+Laptops are replaced every 3 years from the original issue date. The IT portal shows your device age in the "My Devices" section at helpdesk.company.internal.
+
+When your laptop is due for refresh:
+1. IT will notify you 30 days before the refresh date
+2. Select your preferred specification from the options available for your role (see Section 2)
+3. IT sets up the new laptop and arranges handover (in-person or shipped to your home address for remote employees)
+4. Your files in OneDrive are automatically available on the new device — no data migration needed for cloud files
+5. Return the old laptop within 5 business days
+
+Early refresh (before 3 years):
+Approved if the device has repeated hardware failures documented via helpdesk tickets (3+ incidents within 12 months) or if the hardware is genuinely preventing the employee from doing their job (e.g., insufficient RAM for their current workload).
+
+---
+
+5. REPORTING A FAULTY DEVICE
+
+For hardware faults (broken screen, keyboard, battery, ports):
+1. Submit a hardware fault ticket at helpdesk.company.internal > "Hardware Fault"
+2. Describe the fault and how it is impacting your work
+3. Include the laptop serial number (found on the base of the laptop or in Settings > System > About > "Serial number" or Device name)
+4. IT will arrange repair, replacement, or a loaner device
+
+Loaner laptops:
+Available while your device is being repaired. Loaners are pre-configured with standard software. Request a loaner in your fault ticket. IT will have a loaner ready within 1 business day in most cases.
+
+Do not attempt to repair company hardware yourself. Self-repair voids the warranty and may damage the device or cause injury (lithium battery handling).
+
+---
+
+6. LOST OR STOLEN EQUIPMENT
+
+Report immediately:
+1. Call IT at ext. 5500 to report a lost or stolen device — the device will be remotely locked and wiped via Intune within minutes of the report
+2. Complete a Lost/Stolen Asset Report via helpdesk.company.internal
+3. If stolen: also file a police report and provide the reference number to IT and HR
+
+Data security:
+All company laptops are encrypted with BitLocker (Windows) or FileVault (Mac). A lost encrypted laptop with a strong password poses minimal data risk. However, reporting is still mandatory — remote wipe provides additional certainty.
+
+Employee responsibility:
+Employees are responsible for the reasonable care and security of company equipment. Negligent loss or damage (e.g., leaving an unlocked laptop in a visible car, dropping it due to careless handling) may result in partial cost recovery. Accidental damage (e.g., liquid spill, accidental drop despite reasonable care) is covered by the company's equipment insurance with no employee cost. Intent to damage is subject to disciplinary action.
+
+---
+
+7. RETURNING EQUIPMENT
+
+When to return:
+- When leaving the company (must be returned on or before last day — see offboarding checklist in HR-POL-009)
+- When receiving a replacement device (old device within 5 business days)
+- After an approved equipment swap
+
+How to return (in-person):
+IT Helpdesk desk, Ground Floor Building A. Walk in during business hours.
+
+How to return (remote employees):
+IT will email a prepaid shipping label. Package the laptop in the original box if available, or use suitable protective packaging. Confirm the shipment tracking number with IT.
+
+---
+
+Contact the IT Helpdesk at ext. 5500 or helpdesk@company.com for hardware requests and equipment support.
+Submit requests and fault reports at helpdesk.company.internal.

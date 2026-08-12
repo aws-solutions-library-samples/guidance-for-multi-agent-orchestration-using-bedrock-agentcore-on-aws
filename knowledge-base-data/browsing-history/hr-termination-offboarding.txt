@@ -1,0 +1,132 @@
+Policy Title: Termination and Offboarding Policy
+Policy ID: HR-POL-009
+Effective Date: 2024-01-01
+Last Reviewed: 2024-10-01
+Audience: All Employees, Managers
+Department: Human Resources
+Country: United States
+
+---
+
+1. OVERVIEW
+
+This policy describes the process for voluntary resignation, involuntary termination, and offboarding. It sets out the obligations of the company and the departing employee to ensure a smooth, respectful, and compliant transition.
+
+---
+
+2. VOLUNTARY RESIGNATION
+
+Notice Period:
+Employees wishing to resign must provide written notice to their manager and HR. Required notice periods by level:
+
+| Level | Notice Period |
+|---|---|
+| Individual Contributor | 2 weeks |
+| Senior Individual Contributor / Specialist | 3 weeks |
+| Manager / Team Lead | 4 weeks |
+| Director and above | 6 weeks |
+
+Notice should be submitted via the HR portal under "Separation" > "Resignation Notice" and by email to the manager. Notice periods may be waived by mutual agreement.
+
+Garden Leave:
+At its discretion, the company may place a resigning employee on garden leave for part or all of the notice period. During garden leave, the employee remains employed and continues to receive full pay and benefits but is not required to attend work or perform duties.
+
+---
+
+3. INVOLUNTARY TERMINATION
+
+Termination with Notice (Performance or Conduct):
+Where employment is ended due to sustained performance issues or non-gross misconduct following a Performance Improvement Plan (PIP) or disciplinary process, the employee receives notice pay equivalent to their notice period (or payment in lieu of notice).
+
+Termination without Notice (Gross Misconduct):
+Gross misconduct may result in immediate termination without notice or payment in lieu of notice. Examples of gross misconduct include:
+- Theft or fraud
+- Physical violence or threatening behaviour
+- Serious breach of confidentiality or data protection
+- Under the influence of alcohol or drugs at work
+- Gross insubordination or wilful damage to company property
+
+Gross misconduct decisions are made by the employee's VP and HR following an investigation. All terminations require HR sign-off.
+
+Redundancy:
+Where a role is made redundant, the company follows its Redundancy Policy (HR-POL-014), which includes a consultation process and statutory redundancy pay calculation.
+
+---
+
+4. FINAL PAY
+
+The employee's final paycheck will include:
+
+- Base salary through the last day worked
+- Payment for any accrued but unused PTO (up to the carryover cap)
+- Any outstanding expense reimbursements
+- Payment in lieu of notice (if applicable)
+
+Final pay is processed in the next regular payroll cycle following the last day, or earlier if required by applicable law. Bonus entitlement upon termination is governed by the Compensation Policy (HR-POL-005); bonuses are generally not paid to employees who leave before the payment date.
+
+---
+
+5. OFFBOARDING CHECKLIST
+
+Manager responsibilities upon receiving a resignation or actioning a termination:
+
+- [ ] Notify HR immediately and initiate the offboarding workflow in the HR portal
+- [ ] Confirm the last working day and any garden leave arrangements
+- [ ] Arrange a transition plan and knowledge transfer schedule
+- [ ] Communicate the departure to the team and stakeholders appropriately
+
+IT responsibilities (triggered automatically by HR portal offboarding workflow):
+- [ ] Schedule account deactivation for the last working day at 5:00 PM
+- [ ] Disable email, VPN, and all system access
+- [ ] Retrieve company equipment (laptop, phone, security badge, access cards)
+- [ ] Transfer ownership of files, calendars, and shared resources
+
+HR responsibilities:
+- [ ] Conduct exit interview (voluntary for the departing employee)
+- [ ] Process final pay and issue P45/final tax documentation
+- [ ] Confirm COBRA/benefits continuation options (where applicable)
+- [ ] Remove from benefits effective last day of employment (or end of month, per plan rules)
+- [ ] Confirm any post-employment obligations (non-compete, non-solicitation, confidentiality)
+
+---
+
+6. EQUIPMENT RETURN
+
+All company equipment must be returned on or before the last day of employment. Equipment includes: laptop, mobile phone, access cards, keys, printed confidential documents, and any other company property.
+
+Equipment can be returned in person to IT or shipped using a prepaid label provided by IT (for remote employees).
+
+Failure to return equipment may result in deductions from final pay (as permitted by applicable law) or legal action to recover the equipment.
+
+---
+
+7. EXIT INTERVIEW
+
+HR will offer all departing employees the option to participate in a confidential exit interview. The exit interview covers: reasons for leaving, experience at the company, feedback on management, and suggestions for improvement. Participation is voluntary.
+
+Exit interview data is aggregated and used anonymously to improve retention and the employee experience. Individual responses are not shared with managers.
+
+---
+
+8. POST-EMPLOYMENT OBLIGATIONS
+
+Departing employees remain bound by obligations that survive termination of employment:
+
+- Confidentiality: Ongoing obligation to protect company confidential information
+- Non-solicitation: For 12 months following termination, employees may not solicit former colleagues or clients (where applicable and enforceable under law)
+- Intellectual property: All work created during employment remains the company's property
+- Return of information: All confidential information (physical or digital) must be returned or destroyed
+
+Employees with specific non-compete or non-solicitation clauses in their employment contracts should review those documents carefully and consult legal counsel if needed.
+
+---
+
+9. REFERENCES
+
+The company provides neutral references (employment dates, job title, and eligibility for rehire status only) upon request. Enhanced references (performance assessment) are provided only with the departing employee's written consent.
+
+Reference requests should be directed to HR at hr@company.com. Managers must not provide personal references on company letterhead.
+
+---
+
+Contact HR at hr@company.com or extension 4400 with questions about resignation, termination, or offboarding.
